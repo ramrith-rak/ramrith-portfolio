@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useCallback, useEffect } from "react";
+import { createPortal } from "react-dom";
 import { X } from "lucide-react";
 import { asset } from "@/lib/utils";
 
@@ -39,7 +40,7 @@ export function ClickableImage({
         onClick={() => setOpen(true)}
         style={{ cursor: "pointer" }}
       />
-      {open && (
+      {open && typeof document !== "undefined" && createPortal(
         <div
           className="fixed inset-0 z-[200] bg-foreground/95 flex items-center justify-center p-8 md:p-16 animate-in fade-in duration-200"
           onClick={close}
@@ -60,7 +61,8 @@ export function ClickableImage({
             className="max-w-full max-h-full object-contain rounded-sm"
             onClick={(e) => e.stopPropagation()}
           />
-        </div>
+        </div>,
+        document.body,
       )}
     </>
   );

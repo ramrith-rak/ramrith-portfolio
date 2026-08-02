@@ -4,7 +4,7 @@ import { PROJECTS } from "@/lib/data";
 
 const CTA_LABELS: Record<string, string> = {
   "01": "Read the Case Study",
-  "02": "Explore the Platform",
+  "02": "View the Case Study",
   "03": "Read the Thesis",
 };
 
@@ -20,7 +20,7 @@ export default function Home() {
                 <i className="font-light italic">UX/UI Designer.</i>
             </h1>
             <p className="text-lg md:text-xl text-foreground/70 max-w-lg leading-relaxed">
-                I work across the full product cycle: collecting business requirements, designing interfaces, and writing code. Based in Bangkok, working worldwide.
+                I turn complex business requirements into clear, usable digital experiences—from workflow and interface design to functional software built through agentic engineering. Based in Bangkok, working worldwide.
             </p>
         </header>
 

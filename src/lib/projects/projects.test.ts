@@ -13,10 +13,13 @@ describe("Projects Registry", () => {
     expect(PROJECTS[2].id).toBe("03");
   });
 
-  it("should have resolved the metadata description drift on project 02", () => {
+  it("should use the UX/UI and agentic engineering positioning for project 02", () => {
     const project2 = PROJECTS.find((p) => p.id === "02");
     expect(project2).toBeDefined();
-    expect(project2?.description).toContain("(Vibe Coding)");
+    expect(project2?.tag).toBe("UX/UI DESIGN");
+    expect(project2?.title).toBe("HRM — From Paper to Prototype");
+    expect(project2?.description).toContain("agentic engineering");
+    expect(project2?.description.toLowerCase()).not.toContain(["vibe", "coding"].join(" "));
   });
 
   it("should define a distinct thumbnail for project 01", () => {
