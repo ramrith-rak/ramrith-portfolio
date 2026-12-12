@@ -91,7 +91,7 @@ export default function About() {
             </div>
             <div className="md:col-span-8">
               <p className="text-base md:text-[17px] leading-[1.75] text-foreground/85">
-                I design clear, accessible interfaces for enterprise web apps, mobile apps, and macOS tools — grounded in research, design tokens, and WCAG 2.2 standards.
+                I design clear, accessible interfaces for enterprise web apps, mobile apps, and macOS tools — grounded in research, design tokens, and contrast best practices.
               </p>
             </div>
           </div>
