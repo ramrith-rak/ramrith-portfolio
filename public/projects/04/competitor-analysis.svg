@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" role="img" aria-label="Competitor Analysis in Ivory and Ink Editorial style">
+  <defs>
+    <style>
+      .serif { font-family: Georgia, "Crimson Pro", "Times New Roman", serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+      .kicker { font-size: 11px; letter-spacing: 0.14em; fill: #575B66; text-transform: uppercase; }
+      .title { font-size: 28px; font-weight: 400; fill: #1A1C20; }
+      .th { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; fill: #575B66; text-transform: uppercase; }
+      .th-ink { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; fill: #FDFCFB; text-transform: uppercase; }
+      .feat { font-size: 14px; font-weight: 500; fill: #1A1C20; }
+      .feat-sub { font-size: 12px; fill: #6B707C; }
+      .val-yes { font-size: 12.5px; font-weight: 600; fill: #1A1C20; }
+      .val-mid { font-size: 12px; fill: #575B66; }
+      .val-no { font-size: 12px; fill: #A0A4AE; }
+    </style>
+  </defs>
+
+  <!-- Ivory paper canvas -->
+  <rect width="1200" height="580" rx="2" fill="#FDFCFB"/>
+  <rect x="0.5" y="0.5" width="1199" height="579" rx="2" fill="none" stroke="#E6E3DD"/>
+
+  <!-- Editorial Header -->
+  <text x="56" y="54" class="mono kicker">01 / Competitive Landscape</text>
+  <text x="56" y="90" class="serif title">Why Existing macOS Workarounds Fall Short</text>
+  <line x1="56" y1="112" x2="1144" y2="112" stroke="#1A1C20" stroke-width="1"/>
+
+  <!-- Highlight Column: Nuamo (Ivory + Serenity Blue tint) -->
+  <rect x="920" y="132" width="224" height="404" rx="2" fill="#F2F6FA" stroke="#9BB7D4" stroke-width="1"/>
+  <rect x="920" y="132" width="224" height="52" rx="2" fill="#1A1C20"/>
+
+  <!-- Table Header -->
+  <text x="56" y="164" class="mono th">Criterion</text>
+  <text x="440" y="156" text-anchor="middle" class="mono th">Single-Window</text>
+  <text x="440" y="172" text-anchor="middle" class="sans feat-sub">Zoom / Meet</text>
+  <text x="630" y="156" text-anchor="middle" class="mono th">Focus / DND</text>
+  <text x="630" y="172" text-anchor="middle" class="sans feat-sub">macOS built-in</text>
+  <text x="816" y="156" text-anchor="middle" class="mono th">Blur Tools</text>
+  <text x="816" y="172" text-anchor="middle" class="sans feat-sub">Browser / overlay</text>
+  <text x="1032" y="163" text-anchor="middle" class="mono th-ink">Nuamo</text>
+
+  <line x1="56" y1="184" x2="920" y2="184" stroke="#D6D2C9"/>
+
+  <!-- Row 1 -->
+  <text x="56" y="216" class="sans feat">Full-Screen Multi-App Switching</text>
+  <text x="56" y="234" class="sans feat-sub">Move across Figma, browser, and code without re-sharing</text>
+  <text x="440" y="224" text-anchor="middle" class="mono val-no">—</text>
+  <text x="630" y="224" text-anchor="middle" class="mono val-yes">Yes</text>
+  <text x="816" y="224" text-anchor="middle" class="mono val-mid">Browser only</text>
+  <text x="1032" y="224" text-anchor="middle" class="mono val-yes">All macOS apps</text>
+  <line x1="56" y1="248" x2="1144" y2="248" stroke="#E6E3DD"/>
+
+  <!-- Row 2 -->
+  <text x="56" y="274" class="sans feat">One-Way Mirror (Owner Live Preview)</text>
+  <text x="56" y="292" class="sans feat-sub">Presenter reads &amp; replies while viewers see frosted cover</text>
+  <text x="440" y="282" text-anchor="middle" class="mono val-no">—</text>
+  <text x="630" y="282" text-anchor="middle" class="mono val-no">—</text>
+  <text x="816" y="282" text-anchor="middle" class="mono val-mid">Blurs both</text>
+  <text x="1032" y="282" text-anchor="middle" class="mono val-yes">Yes + Full Cover</text>
+  <line x1="56" y1="306" x2="1144" y2="306" stroke="#E6E3DD"/>
+
+  <!-- Row 3 -->
+  <text x="56" y="332" class="sans feat">App-Agnostic Auto-Detection</text>
+  <text x="56" y="350" class="sans feat-sub">Engages automatically on Zoom, Meet, Teams, or LINE</text>
+  <text x="440" y="340" text-anchor="middle" class="mono val-no">Manual</text>
+  <text x="630" y="340" text-anchor="middle" class="mono val-mid">Alerts only</text>
+  <text x="816" y="340" text-anchor="middle" class="mono val-no">Manual</text>
+  <text x="1032" y="340" text-anchor="middle" class="mono val-yes">Automatic</text>
+  <line x1="56" y1="364" x2="1144" y2="364" stroke="#E6E3DD"/>
+
+  <!-- Row 4 -->
+  <text x="56" y="390" class="sans feat">Per-App Notification &amp; Desktop Shield</text>
+  <text x="56" y="408" class="sans feat-sub">Covers private banners without muting work tools</text>
+  <text x="440" y="398" text-anchor="middle" class="mono val-no">—</text>
+  <text x="630" y="398" text-anchor="middle" class="mono val-mid">Mutes all</text>
+  <text x="816" y="398" text-anchor="middle" class="mono val-no">—</text>
+  <text x="1032" y="398" text-anchor="middle" class="mono val-yes">Per-app + Icons</text>
+  <line x1="56" y1="422" x2="1144" y2="422" stroke="#E6E3DD"/>
+
+  <!-- Row 5 -->
+  <text x="56" y="448" class="sans feat">HDMI / Projector Mirror Guard</text>
+  <text x="56" y="466" class="sans feat-sub">Disables Quick Peek when hardware mirroring is active</text>
+  <text x="440" y="456" text-anchor="middle" class="mono val-no">—</text>
+  <text x="630" y="456" text-anchor="middle" class="mono val-no">—</text>
+  <text x="816" y="456" text-anchor="middle" class="mono val-no">—</text>
+  <text x="1032" y="456" text-anchor="middle" class="mono val-yes">Auto Guard</text>
+  <line x1="56" y1="480" x2="1144" y2="480" stroke="#E6E3DD"/>
+
+  <!-- Row 6 -->
+  <text x="56" y="506" class="sans feat">100% Local Processing &amp; Offline License</text>
+  <text x="56" y="524" class="sans feat-sub">Zero screen telemetry, no subscription lock-in</text>
+  <text x="440" y="514" text-anchor="middle" class="mono val-yes">Built-in</text>
+  <text x="630" y="514" text-anchor="middle" class="mono val-yes">Built-in</text>
+  <text x="816" y="514" text-anchor="middle" class="mono val-mid">Varies</text>
+  <text x="1032" y="514" text-anchor="middle" class="mono val-yes">Ed25519 Offline</text>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 580" width="1240" height="580" role="img" aria-label="Nuamo User Flow in Ivory and Ink Editorial style">
+  <defs>
+    <style>
+      .serif { font-family: Georgia, "Crimson Pro", "Times New Roman", serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+      .kicker { font-size: 11px; letter-spacing: 0.14em; fill: #575B66; text-transform: uppercase; }
+      .title { font-size: 28px; font-weight: 400; fill: #1A1C20; }
+      .step-num { font-size: 10px; font-weight: 600; letter-spacing: 0.1em; fill: #575B66; text-transform: uppercase; }
+      .box-title { font-size: 13.5px; font-weight: 600; fill: #1A1C20; }
+      .box-sub { font-size: 11.5px; fill: #575B66; }
+      .edge { font-size: 11px; fill: #575B66; }
+      .inv-num { font-size: 10px; font-weight: 600; letter-spacing: 0.1em; fill: #9BB7D4; text-transform: uppercase; }
+      .inv-title { font-size: 13.5px; font-weight: 600; fill: #FDFCFB; }
+      .inv-sub { font-size: 11.5px; fill: #CBD5E1; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1A1C20"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="580" rx="2" fill="#FDFCFB"/>
+  <rect x="0.5" y="0.5" width="1239" height="579" rx="2" fill="none" stroke="#E6E3DD"/>
+
+  <text x="52" y="48" class="mono kicker">05 / User Flow</text>
+  <text x="52" y="82" class="serif title">Presenter User Flow: From First Setup to Live Screen Sharing</text>
+  <line x1="52" y1="104" x2="1188" y2="104" stroke="#1A1C20" stroke-width="1"/>
+
+  <!-- Step 1: User Setup -->
+  <rect x="52" y="198" width="176" height="98" rx="2" fill="#F6F4F0" stroke="#D6D2C9"/>
+  <text x="68" y="220" class="mono step-num">Step 01 · Setup</text>
+  <text x="68" y="242" class="sans box-title">Select Private Apps</text>
+  <text x="68" y="261" class="sans box-sub">User picks LINE, Slack,</text>
+  <text x="68" y="278" class="sans box-sub">Mail &amp; grants permissions</text>
+
+  <line x1="228" y1="247" x2="274" y2="247" stroke="#1A1C20" stroke-width="1.2" marker-end="url(#arr)"/>
+
+  <!-- Step 2: Join Call & Share -->
+  <rect x="280" y="198" width="184" height="98" rx="2" fill="#F2F6FA" stroke="#9BB7D4" stroke-width="1.5"/>
+  <text x="296" y="220" class="mono step-num">Step 02 · Meeting</text>
+  <text x="296" y="242" class="sans box-title">User Shares Screen</text>
+  <text x="296" y="261" class="sans box-sub">Starts full-screen share in</text>
+  <text x="296" y="278" class="sans box-sub">Zoom, Meet, or LINE Call</text>
+
+  <!-- Decision branch -->
+  <path d="M464 232 L528 176 L556 176" fill="none" stroke="#1A1C20" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="514" y="168" text-anchor="middle" class="mono edge">Online call</text>
+
+  <path d="M464 262 L528 326 L556 326" fill="none" stroke="#1A1C20" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="514" y="346" text-anchor="middle" class="mono edge">In-room / HDMI</text>
+
+  <!-- Branch A: Online Call -->
+  <rect x="562" y="128" width="276" height="100" rx="2" fill="#FDFCFB" stroke="#1A1C20" stroke-width="1.5"/>
+  <text x="580" y="150" class="mono step-num">Step 03A · One-Way Mirror</text>
+  <text x="580" y="172" class="sans box-title">User Reads &amp; Replies Normally</text>
+  <text x="580" y="191" class="sans box-sub">Private chats &amp; banners stay usable</text>
+  <text x="580" y="208" class="sans box-sub">for the user, covered for viewers</text>
+
+  <!-- Branch B: Room / Projector -->
+  <rect x="562" y="276" width="276" height="106" rx="2" fill="#FDFCFB" stroke="#D6D2C9" stroke-width="1.2"/>
+  <text x="580" y="298" class="mono step-num">Step 03B · Full Cover</text>
+  <text x="580" y="320" class="sans box-title">User Switches to Full Cover</text>
+  <text x="580" y="339" class="sans box-sub">Hides both sides for onlookers; holds</text>
+  <text x="580" y="356" class="sans box-sub">Quick Peek only if display isn't mirrored</text>
+
+  <!-- Merge to Step 4 -->
+  <path d="M838 178 L888 178 L918 232" fill="none" stroke="#1A1C20" stroke-width="1.2" marker-end="url(#arr)"/>
+  <path d="M838 329 L888 329 L918 262" fill="none" stroke="#1A1C20" stroke-width="1.2" marker-end="url(#arr)"/>
+
+  <!-- Step 4: Finish Presenting -->
+  <rect x="924" y="196" width="264" height="104" rx="2" fill="#1A1C20"/>
+  <text x="942" y="220" class="mono inv-num">Step 04 · End of Call</text>
+  <text x="942" y="242" class="sans inv-title">User Stops Screen Sharing</text>
+  <text x="942" y="262" class="sans inv-sub">Protected apps &amp; Desktop icons</text>
+  <text x="942" y="280" class="sans inv-sub">restore automatically with zero leak</text>
+
+  <!-- Post-call branches -->
+  <path d="M1056 300 L1056 440 L842 440" fill="none" stroke="#1A1C20" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="1068" y="376" class="mono edge">After call</text>
+
+  <rect x="524" y="408" width="312" height="64" rx="2" fill="#F6F4F0" stroke="#D6D2C9"/>
+  <text x="542" y="434" class="sans box-title">User Returns to Normal Work</text>
+  <text x="542" y="454" class="sans box-sub">Active trial / license stays armed for next call</text>
+
+  <path d="M524 440 L140 440 L140 302" fill="none" stroke="#575B66" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+  <text x="332" y="428" text-anchor="middle" class="mono edge">Ready for next meeting (no re-setup)</text>
+
+  <rect x="524" y="492" width="312" height="48" rx="2" fill="#FDFCFB" stroke="#1A1C20"/>
+  <text x="542" y="514" class="sans box-title" font-size="12.5">If 14-Day Trial Ended During Call</text>
+  <text x="542" y="531" class="sans box-sub">User enters offline License Key before next session</text>
+  <line x1="680" y1="472" x2="680" y2="492" stroke="#1A1C20" stroke-width="1.2"/>
+</svg>

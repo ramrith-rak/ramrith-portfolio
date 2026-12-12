@@ -3,14 +3,15 @@ import { PROJECTS } from "./index";
 import { asset, basePath } from "../utils";
 
 describe("Projects Registry", () => {
-  it("should contain exactly 3 projects", () => {
-    expect(PROJECTS).toHaveLength(3);
+  it("should contain exactly 4 projects", () => {
+    expect(PROJECTS).toHaveLength(4);
   });
 
   it("should have correct and sequential IDs", () => {
     expect(PROJECTS[0].id).toBe("01");
     expect(PROJECTS[1].id).toBe("02");
     expect(PROJECTS[2].id).toBe("03");
+    expect(PROJECTS[3].id).toBe("04");
   });
 
   it("should use the UX/UI and agentic engineering positioning for project 02", () => {

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 600" width="1240" height="600" role="img" aria-label="Nuamo macOS App Information Architecture and Sitemap">
+  <defs>
+    <style>
+      .serif { font-family: Georgia, "Crimson Pro", "Times New Roman", serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+      .kicker { font-size: 11px; letter-spacing: 0.14em; fill: #575B66; text-transform: uppercase; }
+      .title { font-size: 28px; font-weight: 400; fill: #1A1C20; }
+      .root-txt { font-size: 12.5px; font-weight: 600; letter-spacing: 0.08em; fill: #FDFCFB; text-transform: uppercase; }
+      .col-title { font-size: 15px; font-weight: 500; fill: #1A1C20; }
+      .col-sub { font-size: 10.5px; letter-spacing: 0.08em; fill: #575B66; text-transform: uppercase; }
+      .sec { font-size: 12.5px; font-weight: 600; fill: #1A1C20; }
+      .leaf { font-size: 12px; fill: #575B66; }
+    </style>
+  </defs>
+
+  <rect width="1240" height="600" rx="2" fill="#FDFCFB"/>
+  <rect x="0.5" y="0.5" width="1239" height="599" rx="2" fill="none" stroke="#E6E3DD"/>
+
+  <text x="52" y="48" class="mono kicker">04 / Information Architecture (macOS App Sitemap)</text>
+  <text x="52" y="82" class="serif title">Nuamo macOS App Structure &amp; Navigation Hierarchy</text>
+  <line x1="52" y1="104" x2="1188" y2="104" stroke="#1A1C20" stroke-width="1"/>
+
+  <!-- Root -->
+  <rect x="450" y="126" width="340" height="44" rx="2" fill="#1A1C20"/>
+  <text x="620" y="153" text-anchor="middle" class="mono root-txt">Menu Bar Status Item (Nuamo)</text>
+
+  <!-- Hairline connectors -->
+  <path d="M620 170 L620 196 M174 196 L1066 196 M174 196 L174 222 M471 196 L471 222 M769 196 L769 222 M1066 196 L1066 222" fill="none" stroke="#9498A3" stroke-width="1"/>
+
+  <!-- Branch 1: Popover -->
+  <rect x="52" y="222" width="244" height="56" rx="2" fill="#F2F6FA" stroke="#9BB7D4"/>
+  <text x="174" y="246" text-anchor="middle" class="serif col-title">1. Menu Bar Popover</text>
+  <text x="174" y="265" text-anchor="middle" class="mono col-sub">Primary Daily Control</text>
+
+  <rect x="52" y="292" width="244" height="266" rx="2" fill="#FDFCFB" stroke="#E6E3DD"/>
+  <text x="70" y="322" class="sans sec">Live Status &amp; Mode</text>
+  <text x="70" y="342" class="sans leaf">• Off / Armed / Protected</text>
+  <text x="70" y="362" class="sans leaf">• One-Way Mirror / Full Cover</text>
+  <text x="70" y="382" class="sans leaf">• Auto-Detect Screen Share</text>
+  <line x1="70" y1="402" x2="278" y2="402" stroke="#E6E3DD"/>
+  <text x="70" y="428" class="sans sec">Quick Toggles</text>
+  <text x="70" y="448" class="sans leaf">• Protected Apps (+ Override)</text>
+  <text x="70" y="468" class="sans leaf">• Notification Banner Shield</text>
+  <text x="70" y="488" class="sans leaf">• Hide Desktop Icons</text>
+  <text x="70" y="508" class="sans leaf">• Open Settings / Quit</text>
+
+  <!-- Branch 2: Welcome Guide -->
+  <rect x="349" y="222" width="244" height="56" rx="2" fill="#F6F4F0" stroke="#D6D2C9"/>
+  <text x="471" y="246" text-anchor="middle" class="serif col-title">2. Welcome Guide</text>
+  <text x="471" y="265" text-anchor="middle" class="mono col-sub">First-Launch Onboarding</text>
+
+  <rect x="349" y="292" width="244" height="266" rx="2" fill="#FDFCFB" stroke="#E6E3DD"/>
+  <text x="367" y="322" class="sans sec">Step 1 · Overview</text>
+  <text x="367" y="341" class="sans leaf">TH/EN switch &amp; One-Way model</text>
+  <text x="367" y="376" class="sans sec">Step 2 · Protected Apps</text>
+  <text x="367" y="395" class="sans leaf">Installed-app smart suggestions</text>
+  <text x="367" y="430" class="sans sec">Step 3 · Permissions</text>
+  <text x="367" y="449" class="sans leaf">Screen Recording &amp; Accessibility</text>
+  <text x="367" y="484" class="sans sec">Step 4 · Interactive Preview</text>
+  <text x="367" y="503" class="sans leaf">Test shield before first call</text>
+
+  <!-- Branch 3: Settings -->
+  <rect x="647" y="222" width="244" height="56" rx="2" fill="#F6F4F0" stroke="#D6D2C9"/>
+  <text x="769" y="246" text-anchor="middle" class="serif col-title">3. Settings Window</text>
+  <text x="769" y="265" text-anchor="middle" class="mono col-sub">4 Configuration Tabs</text>
+
+  <rect x="647" y="292" width="244" height="266" rx="2" fill="#FDFCFB" stroke="#E6E3DD"/>
+  <text x="665" y="322" class="sans sec">Protected Apps</text>
+  <text x="665" y="341" class="sans leaf">App list, presets &amp; window rules</text>
+  <text x="665" y="376" class="sans sec">General</text>
+  <text x="665" y="395" class="sans leaf">Display-scoped, Login, Updates</text>
+  <text x="665" y="430" class="sans sec">Shortcuts</text>
+  <text x="665" y="449" class="sans leaf">Emergency Shield &amp; Quick Peek</text>
+  <text x="665" y="484" class="sans sec">License</text>
+  <text x="665" y="503" class="sans leaf">14-day trial &amp; offline key entry</text>
+
+  <!-- Branch 4: Live Overlay Layer -->
+  <rect x="944" y="222" width="244" height="56" rx="2" fill="#F6F4F0" stroke="#D6D2C9"/>
+  <text x="1066" y="246" text-anchor="middle" class="serif col-title">4. Active Shield Layer</text>
+  <text x="1066" y="265" text-anchor="middle" class="mono col-sub">System Overlay Surfaces</text>
+
+  <rect x="944" y="292" width="244" height="266" rx="2" fill="#FDFCFB" stroke="#E6E3DD"/>
+  <text x="962" y="322" class="sans sec">Shield Overlay</text>
+  <text x="962" y="341" class="sans leaf">Frosted cover over hidden apps</text>
+  <text x="962" y="376" class="sans sec">One-Way Mirror Preview</text>
+  <text x="962" y="395" class="sans leaf">Owner-only live window layer</text>
+  <text x="962" y="430" class="sans sec">Notification Cover</text>
+  <text x="962" y="449" class="sans leaf">Per-app macOS banner shield</text>
+  <text x="962" y="484" class="sans sec">Context Menu</text>
+  <text x="962" y="503" class="sans leaf">Right-click quick toggle &amp; status</text>
+</svg>

@@ -29,7 +29,7 @@ export default function About() {
               <i className="font-light italic">Ramrith.</i>
             </h1>
             <p className="text-lg md:text-xl font-mono text-foreground/75 max-w-lg leading-relaxed">
-              UX/UI Designer from Thailand with over 2 years of experience in enterprise ERP and financial software. I work across the full product cycle — gathering requirements, designing interfaces, and building features with AI-assisted engineering — so the final software works, not just looks good.
+              UX/UI Designer from Thailand with over 2 years of experience in enterprise ERP, financial software, and independent products. My foundation is design, and I work across the full product cycle — talking to clients, designing systems, building working features with agentic AI, testing with users, and shipping to production.
             </p>
             <div className="flex items-center gap-6 mt-10">
               <a
@@ -59,10 +59,10 @@ export default function About() {
           </div>
           <div className="md:col-span-8 space-y-6">
             <p className="text-base md:text-lg leading-relaxed text-foreground/80 font-mono">
-              Good software starts with understanding the problem before touching the interface. I begin every project by listening — to stakeholders, to users, to the constraints most people skip. Then I design and build with those constraints as the foundation, not an afterthought.
+              Good software starts with understanding the problem before touching the interface. I begin every project by listening — to clients, to users, and to the constraints most people skip — then design with those constraints as the foundation.
             </p>
             <p className="text-base md:text-lg leading-relaxed text-foreground/80 font-mono">
-              What sets me apart is that I don&apos;t stop at design files. I work inside the codebase, manage database tables, and ship features alongside developers. The result is software that works the way it was designed to — without anything lost in translation.
+              I don&apos;t stop at static mockups. I think in systems and use agentic AI with engineering discipline — clear specs, automated checks, and hands-on UAT with real users — to turn designs into working software alongside developers.
             </p>
           </div>
         </section>
@@ -72,11 +72,11 @@ export default function About() {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-16">
             <div className="md:col-span-4">
               <span className="font-serif text-7xl md:text-8xl font-light leading-none text-foreground/[0.06] select-none" aria-hidden="true">01</span>
-              <h3 className="font-serif text-2xl md:text-3xl font-light tracking-tight mt-3">Business Analysis</h3>
+              <h3 className="font-serif text-2xl md:text-3xl font-light tracking-tight mt-3">Discovery &amp; Analysis</h3>
             </div>
             <div className="md:col-span-8">
               <p className="text-base md:text-lg leading-relaxed text-foreground/80 font-mono">
-                I collect requirements directly from clients and design system workflows using UML. Before any pixel is placed, I understand what the business needs and how the software should behave.
+                I talk directly with clients to gather requirements and map workflows in UML. Before any pixel is placed, I make sure the business logic is clear.
               </p>
             </div>
           </div>
@@ -86,11 +86,11 @@ export default function About() {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-16">
             <div className="md:col-span-4">
               <span className="font-serif text-7xl md:text-8xl font-light leading-none text-foreground/[0.06] select-none" aria-hidden="true">02</span>
-              <h3 className="font-serif text-2xl md:text-3xl font-light tracking-tight mt-3">UX/UI Design</h3>
+              <h3 className="font-serif text-2xl md:text-3xl font-light tracking-tight mt-3">UX/UI &amp; Design Systems</h3>
             </div>
             <div className="md:col-span-8">
               <p className="text-base md:text-lg leading-relaxed text-foreground/80 font-mono">
-                I design clean, easy-to-use interfaces for web and mobile apps based on real user needs. Every screen, flow, and interaction is grounded in research and designed for the person using it.
+                I design clear, accessible interfaces for enterprise web apps, mobile apps, and macOS tools — grounded in research, design tokens, and WCAG 2.2 standards.
               </p>
             </div>
           </div>
@@ -100,11 +100,11 @@ export default function About() {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-16">
             <div className="md:col-span-4">
               <span className="font-serif text-7xl md:text-8xl font-light leading-none text-foreground/[0.06] select-none" aria-hidden="true">03</span>
-              <h3 className="font-serif text-2xl md:text-3xl font-light tracking-tight mt-3">UX Engineering</h3>
+              <h3 className="font-serif text-2xl md:text-3xl font-light tracking-tight mt-3">AI-Assisted Build &amp; Delivery</h3>
             </div>
             <div className="md:col-span-8">
               <p className="text-base md:text-lg leading-relaxed text-foreground/80 font-mono">
-                I manage database tables in DBeaver and use Claude Code to build functional UI screens in C# and .NET Blazor. This helps me work smoothly alongside developers and launch software features faster. I am always ready to learn new tools and love building software that is practical, user-friendly, and delivered quickly.
+                I partner with agentic AI using structured specs, design guardrails, and automated tests to ship real UI features (in .NET Blazor and modern web stacks), then validate them through on-site UAT before release.
               </p>
             </div>
           </div>

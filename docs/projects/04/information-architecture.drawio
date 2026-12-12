@@ -1,0 +1,29 @@
+<mxfile>
+  <diagram id="GMW9y3PvBdyh4HddhRo2" name="Page-1">
+    <mxGraphModel>
+  <root>
+    <mxCell id="0"/>
+    <mxCell id="1" parent="0"/>
+    <mxCell id="r" value="Nuamo Product Ecosystem" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1d4ed8;fontColor=#ffffff;strokeColor=#1e40af;" vertex="1" parent="1">
+      
+    <mxGeometry x="73" y="12" width="220" height="50" as="geometry" /></mxCell>
+    <mxCell id="c1" value="1. Menu Bar Popover&#xa;Status, Mode Switcher, Auto-Detect,&#xa;Protected Apps, Notifications, Desktop" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;" vertex="1" parent="1">
+      
+    <mxGeometry x="502" y="114" width="210" height="90" as="geometry" /></mxCell>
+    <mxCell id="c2" value="2. Welcome Guide (4 Steps)&#xa;Mental Model -&gt; Pick Apps -&gt;&#xa;Permissions -&gt; Live Preview" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;" vertex="1" parent="1">
+      
+    <mxGeometry x="742" y="114" width="210" height="90" as="geometry" /></mxCell>
+    <mxCell id="c3" value="3. Settings Window (4 Tabs)&#xa;Protected Apps, General,&#xa;Shortcuts, Offline License" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;" vertex="1" parent="1">
+      
+    <mxGeometry x="12" y="114" width="210" height="90" as="geometry" /></mxCell>
+    <mxCell id="c4" value="4. Companion Web (nuamoapp.com)&#xa;5-Locale Landing, Split-Screen Demo,&#xa;Waitlist + Polar Ed25519 Worker" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;" vertex="1" parent="1">
+      
+    <mxGeometry x="252" y="114" width="220" height="90" as="geometry" /></mxCell>
+    <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;curved=0;exitX=0.6;exitY=1;entryX=0.5;entryY=0;" edge="1" source="r" target="c1" parent="1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="205" y="88" /><mxPoint x="607" y="88" /></Array></mxGeometry></mxCell>
+    <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;curved=0;exitX=0.8;exitY=1;entryX=0.5;entryY=0;" edge="1" source="r" target="c2" parent="1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="249" y="78" /><mxPoint x="847" y="78" /></Array></mxGeometry></mxCell>
+    <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;curved=0;exitX=0.2;exitY=1;entryX=0.5;entryY=0;" edge="1" source="r" target="c3" parent="1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="117" y="88" /></Array></mxGeometry></mxCell>
+    <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;curved=0;exitX=0.4;exitY=1;entryX=0.5;entryY=0;" edge="1" source="r" target="c4" parent="1"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="161" y="98" /><mxPoint x="362" y="98" /></Array></mxGeometry></mxCell>
+  </root>
+</mxGraphModel>
+  </diagram>
+</mxfile>
