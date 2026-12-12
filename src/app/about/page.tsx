@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ClickableImage } from "@/components/image-lightbox";
 import { asset } from "@/lib/utils";
+import { RESUME_PATH } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "About",
@@ -33,7 +34,7 @@ export default function About() {
             </p>
             <div className="flex flex-wrap items-center gap-6 mt-8">
               <a
-                href={asset("/resume.pdf")}
+                href={asset(RESUME_PATH)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-3 bg-foreground text-background px-8 py-4 rounded-md font-mono text-xs font-medium uppercase tracking-[0.18em] transition-all hover:bg-accent hover:text-background hover:-translate-y-0.5"

@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { cn, asset, isActiveRoute } from "@/lib/utils";
 import { Menu, X } from "lucide-react";
-import { NAV_ITEMS } from "@/lib/data";
+import { NAV_ITEMS, RESUME_PATH } from "@/lib/data";
 
 export function Navbar() {
   const pathname = usePathname();
@@ -75,7 +75,7 @@ export function Navbar() {
             </Link>
           ))}
           <a
-            href={asset("/resume.pdf")}
+            href={asset(RESUME_PATH)}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setIsOpen(false)}
@@ -112,7 +112,7 @@ export function Navbar() {
             </Link>
           ))}
           <a
-            href={asset("/resume.pdf")}
+            href={asset(RESUME_PATH)}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex min-h-6 items-center font-mono text-xs font-medium uppercase tracking-[0.16em] transition-colors hover:text-accent text-muted"

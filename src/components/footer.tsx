@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { NAV_ITEMS } from "@/lib/data";
+import { NAV_ITEMS, RESUME_PATH } from "@/lib/data";
 import { asset } from "@/lib/utils";
 
 export function Footer() {
@@ -33,7 +33,7 @@ export function Footer() {
           <div className="flex items-center gap-8">
             <a href="https://linkedin.com/in/ramrith-rak" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-6 items-center hover:text-accent transition-colors">LinkedIn</a>
             <a href="https://github.com/ramrith-rak" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-6 items-center hover:text-accent transition-colors">GitHub</a>
-            <a href={asset("/resume.pdf")} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-6 items-center hover:text-accent transition-colors">Resume</a>
+            <a href={asset(RESUME_PATH)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-6 items-center hover:text-accent transition-colors">Resume</a>
             <span>© 2026</span>
           </div>
         </div>

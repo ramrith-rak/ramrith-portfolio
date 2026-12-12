@@ -30,7 +30,7 @@ describe("Projects Registry", () => {
 
 describe("Asset & Base Path Utility", () => {
   it("should correctly join the base path and target asset path", () => {
-    expect(asset("/resume.pdf")).toBe(basePath + "/resume.pdf");
+    expect(asset("/Ramrith_Rakpoun_UXUI_Designer_Resume.pdf")).toBe(basePath + "/Ramrith_Rakpoun_UXUI_Designer_Resume.pdf");
     expect(asset("/projects/01/hero.png")).toBe(basePath + "/projects/01/hero.png");
   });
 });

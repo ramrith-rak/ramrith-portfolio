@@ -29,6 +29,8 @@ export const CONTACT_LINKS = [
   },
 ] as const;
 
+export const RESUME_PATH = "/Ramrith_Rakpoun_UXUI_Designer_Resume.pdf";
+
 export const NAV_ITEMS = [
   { name: "HOME", path: "/" },
   { name: "ABOUT", path: "/about" },
