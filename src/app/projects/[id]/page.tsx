@@ -55,12 +55,13 @@ export default async function ProjectPage({
         {/* Back Link */}
         <Link
           href="/projects"
-          className="group inline-flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.3em] text-muted hover:text-accent transition-colors mb-24"
+          className="group inline-flex min-h-6 items-center gap-3 text-[10px] font-bold uppercase tracking-[0.3em] text-muted hover:text-accent transition-colors mb-24"
         >
           <ArrowLeft
             size={16}
             strokeWidth={1.5}
             className="transition-transform group-hover:-translate-x-1"
+            aria-hidden="true"
           />
           Back to Projects
         </Link>
@@ -102,10 +103,10 @@ export default async function ProjectPage({
               href={asset(project.asset)}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-3 bg-foreground text-background px-10 py-5 rounded-md text-xs font-bold uppercase tracking-[0.3em] transition-all hover:bg-accent hover:text-foreground hover:-translate-y-0.5 hover:shadow-xl hover:shadow-accent/20"
+              className="inline-flex items-center gap-3 bg-foreground text-background px-10 py-5 rounded-md text-xs font-bold uppercase tracking-[0.3em] transition-all hover:bg-accent hover:text-background hover:-translate-y-0.5 hover:shadow-xl hover:shadow-accent/20"
             >
               Download Full Thesis (PDF)
-              <ArrowUpRight size={16} strokeWidth={1.5} />
+              <ArrowUpRight size={16} strokeWidth={1.5} aria-hidden="true" />
             </a>
           </div>
         )}
@@ -114,9 +115,9 @@ export default async function ProjectPage({
         {(content.role || content.timeline || content.tools) && (
           <section className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-16 mb-32 md:mb-48">
             <div className="md:col-span-4">
-              <h3 className="text-[10px] font-bold uppercase tracking-[0.3em] text-accent mb-6">
+              <h2 className="text-[10px] font-bold uppercase tracking-[0.3em] text-accent mb-6">
                 Context
-              </h3>
+              </h2>
             </div>
             <div className="md:col-span-8 flex flex-wrap gap-12">
               {content.role && (
@@ -160,13 +161,14 @@ export default async function ProjectPage({
           </div>
           <a
             href={emailLink}
-            className="group inline-flex items-center gap-3 bg-foreground text-background px-10 py-5 rounded-md text-xs font-bold uppercase tracking-[0.3em] transition-all hover:bg-accent hover:text-foreground hover:-translate-y-0.5 hover:shadow-xl hover:shadow-accent/20"
+            className="group inline-flex items-center gap-3 bg-foreground text-background px-10 py-5 rounded-md text-xs font-bold uppercase tracking-[0.3em] transition-all hover:bg-accent hover:text-background hover:-translate-y-0.5 hover:shadow-xl hover:shadow-accent/20"
           >
             Start a Conversation
             <ArrowUpRight
               size={16}
               strokeWidth={1.5}
               className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              aria-hidden="true"
             />
           </a>
         </div>

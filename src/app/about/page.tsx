@@ -36,13 +36,13 @@ export default function About() {
                 href={asset("/resume.pdf")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-3 bg-foreground text-background px-8 py-4 rounded-md text-xs font-bold uppercase tracking-[0.2em] transition-all hover:bg-accent hover:text-foreground hover:-translate-y-0.5"
+                className="inline-flex items-center gap-3 bg-foreground text-background px-8 py-4 rounded-md text-xs font-bold uppercase tracking-[0.2em] transition-all hover:bg-accent hover:text-background hover:-translate-y-0.5"
               >
                 Download Resume
               </a>
               <a
                 href="/contact"
-                className="text-[10px] font-bold uppercase tracking-[0.3em] text-muted hover:text-accent transition-colors"
+                className="inline-flex min-h-6 items-center text-[10px] font-bold uppercase tracking-[0.3em] text-muted hover:text-accent transition-colors"
               >
                 Get in Touch →
               </a>

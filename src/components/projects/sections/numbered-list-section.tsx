@@ -8,9 +8,9 @@ export function NumberedListSection({
   return (
     <section className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-16">
       <div className="md:col-span-4">
-        <h3 className="text-[10px] font-bold uppercase tracking-[0.3em] text-accent mb-6">
+        <h2 className="text-[10px] font-bold uppercase tracking-[0.3em] text-accent mb-6">
           {heading}
-        </h3>
+        </h2>
       </div>
       <div className="md:col-span-8 space-y-12">
         {items.map((item, i) => (
@@ -19,9 +19,9 @@ export function NumberedListSection({
               <span className="text-[10px] font-bold text-accent tabular-nums mt-1 shrink-0">
                 {(i + 1).toString().padStart(2, "0")}
               </span>
-              <h4 className="font-serif text-xl md:text-2xl font-light leading-tight text-foreground">
+              <h3 className="font-serif text-xl md:text-2xl font-light leading-tight text-foreground">
                 {item.label}
-              </h4>
+              </h3>
             </div>
             {item.body && (
               <p className="text-sm md:text-base leading-relaxed text-foreground/70 font-mono pl-10 mb-4">
@@ -32,7 +32,7 @@ export function NumberedListSection({
               <ul className="pl-10 space-y-3">
                 {item.subitems.map((sub, j) => (
                   <li key={j} className="flex items-start gap-3">
-                    <span className="w-1 h-1 bg-accent/50 rounded-full mt-2.5 shrink-0" />
+                    <span className="w-1 h-1 bg-accent/50 rounded-full mt-2.5 shrink-0" aria-hidden="true" />
                     <p className="text-sm md:text-base leading-relaxed text-foreground/70 font-mono">
                       <span className="text-foreground/90 font-medium">{sub.label}</span>
                       {": "}

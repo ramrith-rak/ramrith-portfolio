@@ -39,6 +39,7 @@ export default function Contact() {
                       size={17}
                       strokeWidth={1.5}
                       className="text-accent shrink-0"
+                      aria-hidden="true"
                     />
                     <div className="min-w-0">
                       <div className="text-base md:text-lg text-foreground font-light truncate">
@@ -46,7 +47,7 @@ export default function Contact() {
                       </div>
                     </div>
                   </div>
-                  <ArrowUpRight className="w-4 h-4 text-foreground/20 shrink-0 opacity-0 group-hover:opacity-100 transition-all duration-300" />
+                  <ArrowUpRight className="w-4 h-4 text-foreground/40 shrink-0 opacity-0 group-hover:opacity-100 transition-all duration-300" aria-hidden="true" />
                 </a>
               ))}
             </div>
@@ -60,7 +61,7 @@ export default function Contact() {
                 <br />
                 let&apos;s talk <i className="font-light">work.</i>
               </h2>
-              <p className="text-base md:text-lg opacity-50 leading-relaxed max-w-sm">
+              <p className="text-base md:text-lg text-background/75 leading-relaxed max-w-sm">
                 Currently accepting new project inquiries. I typically respond
                 within 24–48 hours.
               </p>
@@ -68,7 +69,7 @@ export default function Contact() {
 
             <a
               href="mailto:ramrith.rak@gmail.com"
-              className="w-fit bg-accent text-foreground px-16 py-8 text-[10px] font-bold uppercase tracking-[0.4em] rounded-md hover:scale-105 transition-all duration-500 shadow-xl shadow-accent/20"
+              className="w-fit bg-accent text-background px-16 py-8 text-[10px] font-bold uppercase tracking-[0.4em] rounded-md hover:scale-105 transition-all duration-500 shadow-xl shadow-accent/20"
             >
               Send Message
             </a>

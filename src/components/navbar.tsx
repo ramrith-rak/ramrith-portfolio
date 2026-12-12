@@ -103,7 +103,7 @@ export function Navbar() {
               key={item.path}
               href={item.path}
               className={cn(
-                "text-[10px] font-bold uppercase tracking-[0.2em] transition-all hover:text-accent",
+                "inline-flex min-h-6 items-center text-[10px] font-bold uppercase tracking-[0.2em] transition-all hover:text-accent",
                 isActiveRoute(pathname, item.path) ? "text-foreground underline underline-offset-8 decoration-accent/50" : "text-muted"
               )}
               aria-current={isActiveRoute(pathname, item.path) ? "page" : undefined}
@@ -115,7 +115,7 @@ export function Navbar() {
             href={asset("/resume.pdf")}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[10px] font-bold uppercase tracking-[0.2em] transition-all hover:text-accent text-muted"
+            className="inline-flex min-h-6 items-center text-[10px] font-bold uppercase tracking-[0.2em] transition-all hover:text-accent text-muted"
           >
             RESUME
           </a>
@@ -124,7 +124,8 @@ export function Navbar() {
         {/* Mobile Menu Button */}
         <button 
           ref={triggerRef}
-          className="flex md:hidden items-center justify-center p-2 text-foreground transition-colors"
+          type="button"
+          className="flex md:hidden min-h-11 min-w-11 items-center justify-center p-2 text-foreground transition-colors"
           onClick={() => setIsOpen(!isOpen)}
           aria-label={isOpen ? "Close menu" : "Open menu"}
           aria-expanded={isOpen}

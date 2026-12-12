@@ -10,9 +10,9 @@ export function ImageGridSection({
   return (
     <section>
       {heading && (
-        <h3 className="text-[10px] font-bold uppercase tracking-[0.3em] text-accent mb-8">
+        <h2 className="text-[10px] font-bold uppercase tracking-[0.3em] text-accent mb-8">
           {heading}
-        </h3>
+        </h2>
       )}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
         {images.map((img, i) => (

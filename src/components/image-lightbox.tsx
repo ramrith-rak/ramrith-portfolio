@@ -1,7 +1,6 @@
 "use client";
 
-import { useState, useCallback, useEffect } from "react";
-import { createPortal } from "react-dom";
+import { useRef, useCallback } from "react";
 import { X } from "lucide-react";
 import { asset } from "@/lib/utils";
 
@@ -16,54 +15,54 @@ export function ClickableImage({
   className?: string;
   loading?: "eager" | "lazy";
 }) {
-  const [open, setOpen] = useState(false);
+  const dialogRef = useRef<HTMLDialogElement>(null);
   const href = asset(src);
 
-  const close = useCallback(() => setOpen(false), []);
+  const openModal = useCallback(() => {
+    dialogRef.current?.showModal();
+  }, []);
 
-  useEffect(() => {
-    if (!open) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") close();
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [open, close]);
+  const closeModal = useCallback(() => {
+    dialogRef.current?.close();
+  }, []);
 
   return (
     <>
-      <img
-        src={href}
-        alt={alt}
-        className={className}
-        loading={loading}
-        onClick={() => setOpen(true)}
-        style={{ cursor: "pointer" }}
-      />
-      {open && typeof document !== "undefined" && createPortal(
-        <div
-          className="fixed inset-0 z-[200] bg-foreground/95 flex items-center justify-center p-8 md:p-16 animate-in fade-in duration-200"
-          onClick={close}
-          role="dialog"
-          aria-modal="true"
-          aria-label={alt}
+      <button
+        type="button"
+        onClick={openModal}
+        className="block w-full h-full cursor-pointer text-left focus-visible:outline-2 focus-visible:outline-accent focus-visible:-outline-offset-2"
+        aria-label={`View larger image: ${alt}`}
+      >
+        <img
+          src={href}
+          alt={alt}
+          className={className}
+          loading={loading}
+        />
+      </button>
+      <dialog
+        ref={dialogRef}
+        onClick={(e) => {
+          if (e.target === dialogRef.current) closeModal();
+        }}
+        className="fixed inset-0 m-0 h-dvh w-screen max-h-none max-w-none bg-foreground/95 p-8 md:p-16 backdrop:bg-transparent open:flex open:items-center open:justify-center"
+        aria-label={alt}
+      >
+        <button
+          type="button"
+          onClick={closeModal}
+          className="fixed top-6 right-6 z-[210] inline-flex min-h-11 min-w-11 items-center justify-center rounded-sm p-2 text-background/85 hover:text-background transition-colors cursor-pointer"
+          aria-label="Close enlarged image"
         >
-          <button
-            onClick={close}
-            className="absolute top-6 right-6 z-[210] p-3 text-background/70 hover:text-background transition-colors"
-            aria-label="Close"
-          >
-            <X size={28} strokeWidth={1.5} />
-          </button>
-          <img
-            src={href}
-            alt={alt}
-            className="max-w-full max-h-full object-contain rounded-sm"
-            onClick={(e) => e.stopPropagation()}
-          />
-        </div>,
-        document.body,
-      )}
+          <X size={28} strokeWidth={1.5} aria-hidden="true" />
+        </button>
+        <img
+          src={href}
+          alt={alt}
+          className="max-w-full max-h-full object-contain rounded-sm"
+        />
+      </dialog>
     </>
   );
 }

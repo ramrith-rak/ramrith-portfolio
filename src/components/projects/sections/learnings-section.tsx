@@ -2,9 +2,9 @@ export function LearningsSection({ heading, items }: { heading?: string; items: 
   return (
     <section className="max-w-3xl mx-auto">
       {heading && (
-        <h3 className="text-[10px] font-bold uppercase tracking-[0.3em] text-accent mb-10 text-center">
+        <h2 className="text-[10px] font-bold uppercase tracking-[0.3em] text-accent mb-10 text-center">
           {heading}
-        </h3>
+        </h2>
       )}
       <ol className="space-y-8">
         {items.map((item, i) => (

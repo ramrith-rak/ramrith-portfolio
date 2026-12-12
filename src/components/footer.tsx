@@ -12,7 +12,7 @@ export function Footer() {
           </h2>
           <a 
             href="mailto:ramrith.rak@gmail.com"
-            className="inline-block bg-foreground text-background px-12 py-6 rounded-md text-xs font-bold uppercase tracking-[0.3em] transition-all hover:bg-accent hover:text-foreground hover:-translate-y-1 hover:shadow-xl hover:shadow-accent/20"
+            className="inline-block bg-foreground text-background px-12 py-6 rounded-md text-xs font-bold uppercase tracking-[0.3em] transition-all hover:bg-accent hover:text-background hover:-translate-y-1 hover:shadow-xl hover:shadow-accent/20"
           >
             Get in Touch
           </a>
@@ -21,9 +21,9 @@ export function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-12 border-t border-border pt-12 text-[10px] font-bold uppercase tracking-widest text-muted">
           <div className="flex flex-col md:flex-row items-center gap-12">
             <span className="text-foreground font-serif text-xl normal-case tracking-tight font-light">Ramrith Rakpoun.</span>
-            <nav className="flex items-center gap-8">
+            <nav className="flex items-center gap-8" aria-label="Footer Navigation">
               {NAV_ITEMS.map((item) => (
-                <Link key={item.path} href={item.path} className="hover:text-accent transition-colors">
+                <Link key={item.path} href={item.path} className="inline-flex min-h-6 items-center hover:text-accent transition-colors">
                   {item.name}
                 </Link>
               ))}
@@ -31,9 +31,9 @@ export function Footer() {
           </div>
           
           <div className="flex items-center gap-8">
-            <a href="https://linkedin.com/in/ramrith-rak" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors">LinkedIn</a>
-            <a href="https://github.com/ramrith-rak" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors">GitHub</a>
-            <a href={asset("/resume.pdf")} target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors">Resume</a>
+            <a href="https://linkedin.com/in/ramrith-rak" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-6 items-center hover:text-accent transition-colors">LinkedIn</a>
+            <a href="https://github.com/ramrith-rak" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-6 items-center hover:text-accent transition-colors">GitHub</a>
+            <a href={asset("/resume.pdf")} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-6 items-center hover:text-accent transition-colors">Resume</a>
             <span>© 2026</span>
           </div>
         </div>
