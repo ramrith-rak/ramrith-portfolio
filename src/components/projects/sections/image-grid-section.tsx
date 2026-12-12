@@ -10,25 +10,27 @@ export function ImageGridSection({
   return (
     <section>
       {heading && (
-        <h2 className="text-[10px] font-bold uppercase tracking-[0.3em] text-accent mb-8">
+        <h2 className="font-serif text-2xl md:text-3xl font-normal tracking-tight text-foreground mb-8">
           {heading}
         </h2>
       )}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
         {images.map((img, i) => (
-          <div key={i}>
-            <div className="aspect-[16/10] bg-[#F5F3F0] rounded-sm border border-border overflow-hidden relative shadow-sm hover:shadow-[0_8px_32px_-4px_rgba(113,146,192,0.12)] hover:-translate-y-1 transition-all duration-700">
+          <figure key={i}>
+            <div className="aspect-[16/10] bg-[#F5F3F0] rounded-sm border border-border overflow-hidden relative shadow-sm hover:shadow-[0_12px_36px_-8px_rgba(72,89,133,0.16)] hover:-translate-y-0.5 transition-all duration-500">
               <ClickableImage
                 src={img.src}
                 alt={img.alt}
-                className="absolute inset-0 w-full h-full p-6 md:p-8 object-contain transition-all duration-700"
+                className="absolute inset-0 w-full h-full p-5 md:p-7 object-contain transition-all duration-500"
                 loading="lazy"
               />
             </div>
             {img.caption && (
-              <p className="text-xs font-mono text-muted mt-3">{img.caption}</p>
+              <figcaption className="text-sm text-muted mt-3 leading-relaxed">
+                {img.caption}
+              </figcaption>
             )}
-          </div>
+          </figure>
         ))}
       </div>
     </section>

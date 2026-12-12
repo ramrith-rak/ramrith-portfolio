@@ -1,20 +1,27 @@
 import type { Metadata, Viewport } from "next";
-import { JetBrains_Mono, Crimson_Pro } from "next/font/google";
+import { Plus_Jakarta_Sans, JetBrains_Mono, Crimson_Pro } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
 
+const plusJakartaSans = Plus_Jakarta_Sans({
+  variable: "--font-plus-jakarta",
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
+});
+
 const jetbrainsMono = JetBrains_Mono({
   variable: "--font-jetbrains-mono",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "700"],
+  weight: ["400", "500", "600"],
   display: "swap",
 });
 
 const crimsonPro = Crimson_Pro({
   variable: "--font-crimson-pro",
   subsets: ["latin"],
-  weight: ["200", "300", "400", "700"],
+  weight: ["300", "400", "500", "600"],
   style: ["normal", "italic"],
   display: "swap",
 });
@@ -30,7 +37,7 @@ export const metadata: Metadata = {
     default: "Ramrith Rakpoun (Ram) | UX/UI Designer",
     template: "%s | Ramrith Rakpoun",
   },
-  description: "UX/UI Designer & Creative Engineer focused on high-utility digital experiences.",
+  description: "UX/UI Designer focused on enterprise ERP, design systems, and agentic AI product delivery.",
 };
 
 export default function RootLayout({
@@ -39,8 +46,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${jetbrainsMono.variable} ${crimsonPro.variable} antialiased`}>
-      <body className="min-h-screen flex flex-col bg-background text-foreground font-mono">
+    <html lang="en" className={`${plusJakartaSans.variable} ${jetbrainsMono.variable} ${crimsonPro.variable} antialiased`}>
+      <body className="min-h-screen flex flex-col bg-background text-foreground font-sans">
         <div className="grain" aria-hidden="true" />
         <a 
           href="#main-content" 

@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useCallback } from "react";
-import { X } from "lucide-react";
+import { Maximize2, X } from "lucide-react";
 import { asset } from "@/lib/utils";
 
 export function ClickableImage({
@@ -31,7 +31,7 @@ export function ClickableImage({
       <button
         type="button"
         onClick={openModal}
-        className="block w-full h-full cursor-pointer text-left focus-visible:outline-2 focus-visible:outline-accent focus-visible:-outline-offset-2"
+        className="group/lightbox relative block w-full h-full cursor-zoom-in text-left focus-visible:outline-2 focus-visible:outline-accent focus-visible:-outline-offset-2"
         aria-label={`View larger image: ${alt}`}
       >
         <img
@@ -40,6 +40,13 @@ export function ClickableImage({
           className={className}
           loading={loading}
         />
+        <span
+          className="pointer-events-none absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-sm bg-foreground/85 px-2.5 py-1.5 font-mono text-[11px] font-medium text-background opacity-0 transition-opacity duration-200 group-hover/lightbox:opacity-100 group-focus-visible/lightbox:opacity-100"
+          aria-hidden="true"
+        >
+          <Maximize2 size={12} strokeWidth={1.75} />
+          Enlarge
+        </span>
       </button>
       <dialog
         ref={dialogRef}

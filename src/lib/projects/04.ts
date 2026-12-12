@@ -10,6 +10,8 @@ export const project04: CaseStudyProject = {
   featured: true,
   image: "/projects/04/hero.png",
   thumbnail: "/projects/04/web-hero.png",
+  liveUrl: "https://nuamoapp.com",
+  liveLabel: "Visit nuamoapp.com",
   role: "Sole UX/UI Designer & Product Builder",
   timeline: "Dec 2026 (v1.0-rc)",
   tools: ["Agentic Engineering", "SwiftUI / AppKit", "Astro", "Cloudflare Workers", "Figma"],
@@ -35,9 +37,9 @@ export const project04: CaseStudyProject = {
     {
       type: "image",
       src: "/projects/04/competitor-analysis.svg",
-      alt: "Competitor analysis comparing Nuamo against macOS single-window share, Focus mode, and blur tools",
+      alt: "Competitive matrix comparing Nuamo against PliimPRO, Stealthly, Muzzle and macOS Focus, and Zoom/Meet Window Share",
       caption:
-        "Competitor analysis comparing native macOS sharing workarounds and overlay utilities against presenter privacy requirements.",
+        "Competitive matrix synthesized from a 12-tool macOS audit (PliimPRO, Stealthly, Muzzle/Focus, Window Share, and adjacent presenter utilities).",
     },
     {
       type: "text-group",

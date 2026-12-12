@@ -13,4 +13,4 @@ export const PROJECT_CONTENT: Record<string, CaseStudyProject> = {
   "04": project04,
 };
 
-export const PROJECTS: CaseStudyProject[] = [project01, project02, project03, project04];
+export const PROJECTS: CaseStudyProject[] = [project04, project01, project02, project03];

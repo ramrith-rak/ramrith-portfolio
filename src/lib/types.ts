@@ -8,6 +8,8 @@ export interface ProjectBase {
   image: string | null;
   thumbnail?: string;
   asset?: string;
+  liveUrl?: string;
+  liveLabel?: string;
 }
 
 export interface CaseStudyProject extends ProjectBase {

@@ -97,14 +97,14 @@ export function Navbar() {
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-16" aria-label="Main Navigation">
+        <nav className="hidden md:flex items-center gap-12" aria-label="Main Navigation">
           {NAV_ITEMS.map((item) => (
             <Link
               key={item.path}
               href={item.path}
               className={cn(
-                "inline-flex min-h-6 items-center text-[10px] font-bold uppercase tracking-[0.2em] transition-all hover:text-accent",
-                isActiveRoute(pathname, item.path) ? "text-foreground underline underline-offset-8 decoration-accent/50" : "text-muted"
+                "inline-flex min-h-6 items-center font-mono text-xs font-medium uppercase tracking-[0.16em] transition-colors hover:text-accent",
+                isActiveRoute(pathname, item.path) ? "text-foreground underline underline-offset-8 decoration-accent" : "text-muted"
               )}
               aria-current={isActiveRoute(pathname, item.path) ? "page" : undefined}
             >
@@ -115,7 +115,7 @@ export function Navbar() {
             href={asset("/resume.pdf")}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-6 items-center text-[10px] font-bold uppercase tracking-[0.2em] transition-all hover:text-accent text-muted"
+            className="inline-flex min-h-6 items-center font-mono text-xs font-medium uppercase tracking-[0.16em] transition-colors hover:text-accent text-muted"
           >
             RESUME
           </a>

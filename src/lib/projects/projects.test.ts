@@ -7,11 +7,8 @@ describe("Projects Registry", () => {
     expect(PROJECTS).toHaveLength(4);
   });
 
-  it("should have correct and sequential IDs", () => {
-    expect(PROJECTS[0].id).toBe("01");
-    expect(PROJECTS[1].id).toBe("02");
-    expect(PROJECTS[2].id).toBe("03");
-    expect(PROJECTS[3].id).toBe("04");
+  it("should order projects by hiring impact (Nuamo, Thailand Post, HRM, Petopia)", () => {
+    expect(PROJECTS.map((p) => p.id)).toEqual(["04", "01", "02", "03"]);
   });
 
   it("should use the UX/UI and agentic engineering positioning for project 02", () => {
