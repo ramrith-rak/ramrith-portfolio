@@ -19,7 +19,7 @@ export default function About() {
               <ClickableImage
                 src="/profile.jpg"
                 alt="Ramrith Rakpoun"
-                className="absolute inset-0 w-full h-full object-cover"
+                className="absolute inset-0 w-full h-full object-cover object-[50%_25%]"
               />
             </div>
           </div>
