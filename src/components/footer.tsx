@@ -30,9 +30,10 @@ export function Footer() {
             </nav>
           </div>
           
-          <div className="flex items-center gap-8">
+          <div className="flex flex-wrap items-center justify-center gap-8">
             <a href="https://linkedin.com/in/ramrith-rak" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-6 items-center hover:text-accent transition-colors">LinkedIn</a>
             <a href="https://github.com/ramrith-rak" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-6 items-center hover:text-accent transition-colors">GitHub</a>
+            <a href="https://fastwork.com/user/ramrith" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-6 items-center hover:text-accent transition-colors">Fastwork</a>
             <a href={asset(RESUME_PATH)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-6 items-center hover:text-accent transition-colors">Resume</a>
             <span>© 2026</span>
           </div>

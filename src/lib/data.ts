@@ -1,4 +1,4 @@
-import { Mail, Globe, Terminal, Phone } from "lucide-react";
+import { Mail, Globe, Terminal, Phone, Briefcase } from "lucide-react";
 
 export { PROJECTS } from "./projects";
 
@@ -26,6 +26,12 @@ export const CONTACT_LINKS = [
     value: "github.com/ramrith-rak",
     icon: Terminal,
     href: "https://github.com/ramrith-rak",
+  },
+  {
+    name: "Fastwork",
+    value: "fastwork.com/user/ramrith",
+    icon: Briefcase,
+    href: "https://fastwork.com/user/ramrith",
   },
 ] as const;
 
