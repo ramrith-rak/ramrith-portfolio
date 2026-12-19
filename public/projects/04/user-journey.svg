@@ -36,10 +36,10 @@
 <text x="49" y="554" fill="#4E6272" font-family="Arial,sans-serif" font-size="12">More concerned</text>
 <polyline points="170,507 1008,507" fill="none" stroke="#BEBCB1" stroke-width="1.6" stroke-dasharray="5 4"/>
 <polyline points="269,526 482,491 695,550 908,476" fill="none" stroke="#086F65" stroke-width="1.6"/>
-<circle cx="269" cy="526" r="6" fill="#086F65" stroke="#FDFBF7" stroke-width="2"/>
-<circle cx="482" cy="491" r="6" fill="#086F65" stroke="#FDFBF7" stroke-width="2"/>
-<circle cx="695" cy="550" r="6" fill="#086F65" stroke="#FDFBF7" stroke-width="2"/>
-<circle cx="908" cy="476" r="6" fill="#086F65" stroke="#FDFBF7" stroke-width="2"/>
+<g transform="translate(269 526)" aria-hidden="true"><circle r="10" fill="#FFF1D5" stroke="#086F65" stroke-width="1.4"/><path d="M-4 -3h1 M3 -3h1 M-4 4 H4 M-1 2 V6 M2 2 V6" fill="none" stroke="#264439" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(482 491)" aria-hidden="true"><circle r="10" fill="#E6F0FA" stroke="#086F65" stroke-width="1.4"/><path d="M-4 -3h1 M3 -3h1 M-3 5 Q0 2 4 4" fill="none" stroke="#264439" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(695 550)" aria-hidden="true"><circle r="10" fill="#FCE9E3" stroke="#086F65" stroke-width="1.4"/><path d="M-4 -3h1 M3 -3h1 M-4 6 Q0 0 4 6" fill="none" stroke="#264439" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(908 476)" aria-hidden="true"><circle r="10" fill="#E4F3E9" stroke="#086F65" stroke-width="1.4"/><path d="M-4 -3h1 M3 -3h1 M-4 3 Q0 9 4 3" fill="none" stroke="#264439" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text x="269" y="550" fill="#086F65" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle"><tspan x="269" dy="0">Rushed</tspan></text>
 <text x="482" y="478" fill="#086F65" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle"><tspan x="482" dy="0">Focused</tspan></text>
 <text x="695" y="532" fill="#086F65" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle"><tspan x="695" dy="0">Anxious</tspan></text>
