@@ -1,69 +1,165 @@
-import { asset } from "@/lib/utils";
 import Link from "next/link";
-import { PROJECTS } from "@/lib/data";
+import { PROJECTS, RESUME_PATH } from "@/lib/data";
+import { asset } from "@/lib/utils";
 
-const CTA_LABELS: Record<string, string> = {
-  "01": "Read the Case Study",
-  "02": "View the Case Study",
-  "03": "Read the Thesis",
-  "04": "Read the Case Study",
+type HomeProjectMeta = {
+  title: string;
+  category: string;
+  summary: string;
+  image?: { src: string; alt: string };
+  comparison?: {
+    before: { src: string; alt: string; caption: string };
+    after: { src: string; alt: string; caption: string };
+  };
+  ctaLabel: string;
+  ctaAriaLabel?: string;
+  external?: boolean;
+};
+
+const HOME_PROJECT_META: Record<string, HomeProjectMeta> = {
+  "04": {
+    title: "NUAMO",
+    category: "Website design",
+    summary: "I designed a side-by-side demo to show what stays private during screen sharing.",
+    image: {
+      src: "/projects/04/web-hero.png",
+      alt: "NUAMO website comparing a presenter’s private chat with the audience’s view",
+    },
+    ctaLabel: "Visit nuamoapp.com",
+    external: true,
+  },
+  "01": {
+    title: "Thailand Post",
+    category: "Mobile app redesign",
+    summary: "I added estimated delivery dates and a progress tracker so people could see when to expect a parcel.",
+    comparison: {
+      before: {
+        src: "/projects/01/image-3.png",
+        alt: "Original parcel tracking screens",
+        caption: "Before",
+      },
+      after: {
+        src: "/projects/01/hero.png",
+        alt: "New parcel list with estimated dates and a progress tracker",
+        caption: "After",
+      },
+    },
+    ctaLabel: "Read case study",
+    ctaAriaLabel: "Read case study for Thailand Post",
+  },
+  "02": {
+    title: "HRM",
+    category: "Web app prototype",
+    summary: "I designed a draft option so employees could save receipts now and submit claims later.",
+    image: {
+      src: "/projects/02/expense-workflow.png",
+      alt: "Expense claim form with saved drafts for review",
+    },
+    ctaLabel: "Read case study",
+    ctaAriaLabel: "Read case study for HRM",
+  },
 };
 
 export default function Home() {
+  const featuredProjects = PROJECTS.filter((project) => project.id in HOME_PROJECT_META);
+
   return (
-    <div className="container mx-auto px-6 md:px-12 py-28 md:py-36">
-      <div className="max-w-7xl mx-auto">
-
-        {/* Editorial Hero */}
-        <header className="reveal-item mb-28 md:mb-40">
-            <h1 className="font-serif text-[clamp(3.25rem,8vw,6rem)] font-light leading-[0.92] tracking-[-0.03em] mb-6 md:mb-8">
-                Ramrith Rakpoun<br />
-                <i className="font-light italic">UX/UI Designer.</i>
-            </h1>
-            <p className="text-lg md:text-xl text-foreground/80 max-w-xl leading-relaxed">
-                I turn complex business requirements into clear, usable digital experiences—from workflow and interface design to functional software built through agentic engineering. Based in Bangkok, working worldwide.
-            </p>
-        </header>
-
-        {/* Vertical Asymmetric Project List */}
-        <section className="space-y-28 md:space-y-44">
-          {PROJECTS.filter(p => p.featured || PROJECTS.indexOf(p) < 3).map((project, index) => (
-            <Link
-              key={project.id}
-              href={`/projects/${project.id}`}
-              className="group grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-center no-underline text-inherit reveal-item"
-              style={{ animationDelay: `${200 + index * 150}ms` }}
+    <div className="v4-container">
+      <header className="v4-hero">
+        <div>
+          <h1 className="v4-h1">Ramrith Rakpoun</h1>
+          <div className="v4-role">UX/UI Designer</div>
+        </div>
+        <div>
+          <p className="v4-copy v4-hero-copy">
+            I design websites and apps that make complex tasks easier to follow.
+          </p>
+          <div className="v4-links">
+            <a className="v4-link v4-primary" href="#work">
+              View work <span aria-hidden="true">↓</span>
+            </a>
+            <a
+              className="v4-link"
+              href={asset(RESUME_PATH)}
+              target="_blank"
+              rel="noopener noreferrer"
             >
-              {/* Image Container */}
-              <div className="md:col-span-7 aspect-[16/10] bg-[#F5F3F0] rounded-sm border border-border overflow-hidden relative shadow-sm transition-all duration-700 group-hover:shadow-[0_12px_36px_-8px_rgba(72,89,133,0.16)] group-hover:-translate-y-1">
-                 <img
-                   src={asset(project.thumbnail || project.image || "")}
-                   alt={project.title}
-                   className="absolute inset-0 w-full h-full p-6 md:p-10 object-contain transition-all duration-700"
-                   loading={index === 0 ? "eager" : "lazy"}
-                 />
+              Resume <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <section id="work">
+        <div className="v4-heading">
+          <h2 className="v4-h2">Selected work</h2>
+        </div>
+
+        {featuredProjects.map((project, index) => {
+          const meta = HOME_PROJECT_META[project.id];
+          const isAlternated = index % 2 === 1;
+          const externalHref = project.liveUrl || "https://nuamoapp.com/";
+
+          return (
+            <article
+              key={project.id}
+              className={`v4-card ${isAlternated ? "v4-post" : ""}`}
+            >
+              <div className="v4-project-title">
+                <div className="v4-type">{meta.category}</div>
+                <h3 className="v4-h3">{meta.title}</h3>
               </div>
 
-              {/* Info Container — consistent left-aligned F-pattern scan */}
-              <div className="md:col-span-5 flex flex-col gap-5 text-left items-start">
-                <span className="font-mono text-xs font-medium uppercase tracking-[0.18em] text-accent">
-                    {project.tag}
-                </span>
-                <h2 className="font-serif text-4xl md:text-6xl font-light leading-[0.98] tracking-tight">
-                    {project.title}
-                </h2>
-                <p className="text-base text-muted leading-relaxed max-w-md">
-                    {project.description}
-                </p>
-                <div className="editorial-underline font-mono text-xs font-medium uppercase tracking-[0.16em] pb-1.5 w-fit">
-                    {CTA_LABELS[project.id] || "View Case Study"}
-                </div>
+              <div className="v4-art">
+                {meta.comparison ? (
+                  <>
+                    <figure>
+                      <img
+                        src={asset(meta.comparison.before.src)}
+                        alt={meta.comparison.before.alt}
+                      />
+                      <figcaption className="v4-figcaption">
+                        {meta.comparison.before.caption}
+                      </figcaption>
+                    </figure>
+                    <figure>
+                      <img
+                        src={asset(meta.comparison.after.src)}
+                        alt={meta.comparison.after.alt}
+                      />
+                      <figcaption className="v4-figcaption">
+                        {meta.comparison.after.caption}
+                      </figcaption>
+                    </figure>
+                  </>
+                ) : meta.image ? (
+                  <img
+                    src={asset(meta.image.src)}
+                    alt={meta.image.alt}
+                  />
+                ) : null}
               </div>
-            </Link>
-          ))}
-        </section>
 
-      </div>
+              <div className="v4-details">
+                <p className="v4-copy">{meta.summary}</p>
+                {meta.external ? (
+                  <a className="v4-link" href={externalHref}>
+                    {meta.ctaLabel} <span aria-hidden="true">↗</span>
+                  </a>
+                ) : (
+                  <Link
+                    className="v4-link"
+                    aria-label={meta.ctaAriaLabel}
+                    href={`/projects/${project.id}`}
+                  >
+                    {meta.ctaLabel} <span aria-hidden="true">↗</span>
+                  </Link>
+                )}
+              </div>
+            </article>
+          );
+        })}
+      </section>
     </div>
   );
 }

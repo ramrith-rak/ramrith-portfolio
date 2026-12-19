@@ -12,43 +12,39 @@ export function ComparisonSection({
   body?: string;
 }) {
   return (
-    <section className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-16">
+    <section className="grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-14">
       <div className="md:col-span-4">
-        <h2 className="font-serif text-2xl md:text-3xl font-normal tracking-tight text-foreground">
+        <h2 className="v4-h2 text-[22px] md:text-[26px] text-[#191919]">
           {heading}
         </h2>
       </div>
       <div className="md:col-span-8 space-y-6">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="bg-[#EFEDE7] p-4 md:p-6 rounded-[12px] shadow-[inset_0_0_0_1px_rgba(25,25,25,0.047)] grid grid-cols-1 sm:grid-cols-2 gap-6 items-end">
           <figure>
-            <figcaption className="font-mono text-xs font-medium uppercase tracking-[0.16em] text-muted mb-3">
+            <ClickableImage
+              src={before.src}
+              alt={before.alt}
+              className="block w-full h-auto rounded-[4px] shadow-[0_6px_18px_rgba(25,25,25,0.082)]"
+              loading="lazy"
+            />
+            <figcaption className="v4-figcaption text-center mt-3">
               Before
             </figcaption>
-            <div className="aspect-[4/3] bg-[#F5F3F0] rounded-sm border border-border overflow-hidden relative shadow-sm hover:shadow-[0_12px_36px_-8px_rgba(72,89,133,0.16)] hover:-translate-y-0.5 transition-all duration-500">
-              <ClickableImage
-                src={before.src}
-                alt={before.alt}
-                className="absolute inset-0 w-full h-full p-4 md:p-6 object-contain transition-all duration-500"
-                loading="lazy"
-              />
-            </div>
           </figure>
           <figure>
-            <figcaption className="font-mono text-xs font-medium uppercase tracking-[0.16em] text-accent mb-3">
+            <ClickableImage
+              src={after.src}
+              alt={after.alt}
+              className="block w-full h-auto rounded-[4px] shadow-[0_6px_18px_rgba(25,25,25,0.082)]"
+              loading="lazy"
+            />
+            <figcaption className="v4-figcaption text-center mt-3 text-[#191919]">
               After
             </figcaption>
-            <div className="aspect-[4/3] bg-[#F5F3F0] rounded-sm border border-accent/40 overflow-hidden relative shadow-sm hover:shadow-[0_12px_36px_-8px_rgba(72,89,133,0.2)] hover:-translate-y-0.5 transition-all duration-500">
-              <ClickableImage
-                src={after.src}
-                alt={after.alt}
-                className="absolute inset-0 w-full h-full p-4 md:p-6 object-contain transition-all duration-500"
-                loading="lazy"
-              />
-            </div>
           </figure>
         </div>
         {body && (
-          <p className="text-base leading-[1.75] text-foreground/80 max-w-[65ch]">
+          <p className="v4-copy text-[16px] md:text-[18px] leading-[1.65] max-w-[65ch]">
             {body}
           </p>
         )}

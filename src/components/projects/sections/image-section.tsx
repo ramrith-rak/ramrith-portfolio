@@ -3,16 +3,16 @@ import { ClickableImage } from "@/components/image-lightbox";
 export function ImageSection({ src, alt, caption }: { src: string; alt: string; caption?: string }) {
   return (
     <figure>
-      <div className="aspect-[16/9] bg-[#F5F3F0] rounded-sm border border-border overflow-hidden relative shadow-sm hover:shadow-[0_12px_36px_-8px_rgba(72,89,133,0.16)] hover:-translate-y-0.5 transition-all duration-500">
+      <div className="bg-[#EFEDE7] p-4 md:p-6 rounded-[12px] shadow-[inset_0_0_0_1px_rgba(25,25,25,0.047)]">
         <ClickableImage
           src={src}
           alt={alt}
-          className="absolute inset-0 w-full h-full p-5 md:p-8 object-contain transition-all duration-500"
+          className="block w-full h-auto rounded-[4px] shadow-[0_6px_18px_rgba(25,25,25,0.082)]"
           loading="lazy"
         />
       </div>
       {caption && (
-        <figcaption className="text-sm text-muted mt-3.5 text-center max-w-2xl mx-auto leading-relaxed">
+        <figcaption className="v4-figcaption mt-3 text-center max-w-[62ch] mx-auto leading-relaxed">
           {caption}
         </figcaption>
       )}
