@@ -112,13 +112,13 @@ export const project04: CaseStudyProject = {
       heading: "Onboarding & Permission Trust Flow",
       images: [
         {
-          src: "/projects/04/app-welcome.jpg",
-          alt: "Nuamo Welcome Guide step 1 with TH/EN language switcher",
+          src: "/projects/04/app-welcome.webp",
+          alt: "Nuamo Welcome Guide step 1 with an English language dropdown",
           caption:
-            "Step 1: Introduces the Viewer vs. Presenter mental model with instant Thai/English switching.",
+            "Step 1: Introduces what viewers see and what the presenter can still use, with a language menu at the top.",
         },
         {
-          src: "/projects/04/app-permissions.jpg",
+          src: "/projects/04/app-permissions.webp",
           alt: "Nuamo permission onboarding comparing Full Cover and One-Way Mirror",
           caption:
             "Step 4: Explains why Screen Recording and Accessibility are requested, after the optional Shield preview.",
@@ -130,13 +130,13 @@ export const project04: CaseStudyProject = {
       heading: "Daily Control & Configuration",
       images: [
         {
-          src: "/projects/04/app-popover.jpg",
-          alt: "Nuamo Menu Bar Popover in Armed state with mode switcher and protection toggles",
+          src: "/projects/04/app-popover.webp",
+          alt: "Nuamo menu bar popover in Ready state with a mode switcher and protection toggles",
           caption:
-            "Menu Bar Popover: Mode switcher, automatic detection toggle, and per-layer privacy controls.",
+            "Menu Bar Popover in Ready state: switch modes, enable automatic detection, or start Shield manually.",
         },
         {
-          src: "/projects/04/app-protected-apps.jpg",
+          src: "/projects/04/app-protected-apps.webp",
           alt: "Nuamo Protected Apps settings with installed app suggestions and role presets",
           caption:
             "Protected Apps settings: Installed-app suggestions and role presets (Tech/Dev, PM/Design, Creator, Team).",
@@ -145,7 +145,7 @@ export const project04: CaseStudyProject = {
     },
     {
       type: "image",
-      src: "/projects/04/app-license.jpg",
+      src: "/projects/04/app-license.webp",
       alt: "Nuamo offline Ed25519 license activation settings tab",
       caption:
         "License tab: 14-day full trial status and offline NUAMO-1 key activation verified locally with zero phone-home requests.",
