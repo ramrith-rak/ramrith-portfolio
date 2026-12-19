@@ -1,38 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1035" height="620" viewBox="0 0 1035 620" role="img" aria-labelledby="title desc"><title id="title">What the presenter can open and configure</title><desc id="desc">Daily controls live in the menu bar. First-run onboarding and system overlays are triggered separately. First launch. Welcome Guide. 1. Welcome  →  2. Protected Apps  →  3. Try Shield Now  →  4. Permissions  →  5. Ready.. Menu bar icon. Nuamo popover. Ready / Shield Active status; One-Way Mirror / Full Cover; auto-detect; Start / Stop Shield; protection toggles; Settings and Quit.. Popover → Settings. Settings window. Protected Apps: list, suggestions and presets. General: launch, language and shield behavior. Shortcuts: keyboard controls. License: trial and activation.. Protection starts. Shield overlays. System-triggered, not a navigation destination. Protected-window cover and optional notification cover; One-Way Mirror retains the presenter’s live view. Screen Recording enables One-Way Mirror. Accessibility enables notification shielding; the opaque preview can run before either is granted.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#47647c"/></marker></defs><rect x="0" y="0" width="1035" height="620" rx="0" fill="#FDFCFB" stroke="none"/>
-<rect x="1" y="1" width="1033" height="618" rx="7" fill="none" stroke="#DEDAD2"/>
-<text x="36" y="40" fill="#4D6177" font-family="Arial,sans-serif" font-size="13" font-weight="700"><tspan x="36" dy="0">04 / INFORMATION ARCHITECTURE</tspan></text>
-<text x="36" y="84" fill="#20262C" font-family="Georgia,sans-serif" font-size="33" font-weight="400"><tspan x="36" dy="0">What the presenter can open and configure</tspan></text>
-<text x="36" y="116" fill="#4A5460" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="36" dy="0">Daily controls live in the menu bar. First-run onboarding and system overlays are triggered separately.</tspan></text>
-<rect x="36" y="145" width="955" height="36" rx="5" fill="#243548" stroke="none"/>
-<text x="50" y="167" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="13" font-weight="700"><tspan x="50" dy="0">ENTRY POINT</tspan></text>
-<text x="270" y="167" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="13" font-weight="700"><tspan x="270" dy="0">SURFACE</tspan></text>
-<text x="520" y="167" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="13" font-weight="700"><tspan x="520" dy="0">CONTENTS</tspan></text>
-<rect x="36" y="189" width="955" height="88" rx="6" fill="#F2F0EB" stroke="none"/>
-<rect x="44" y="197" width="206" height="72" rx="5" fill="#EDE8DF" stroke="#E0DBD2"/>
-<text x="54" y="221" fill="#233950" font-family="Arial,sans-serif" font-size="15" font-weight="700"><tspan x="54" dy="0">First launch</tspan></text>
-<rect x="261" y="197" width="236" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
-<text x="271" y="220" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="700"><tspan x="271" dy="0">Welcome Guide</tspan></text>
-<rect x="511" y="197" width="471" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
-<text x="521" y="220" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="521" dy="0">1. Welcome → 2. Protected Apps → 3. Try Shield Now → 4.</tspan><tspan x="521" dy="20">Permissions → 5. Ready.</tspan></text>
-<rect x="36" y="286" width="955" height="88" rx="6" fill="#F8F7F4" stroke="none"/>
-<rect x="44" y="294" width="206" height="72" rx="5" fill="#EDE8DF" stroke="#E0DBD2"/>
-<text x="54" y="318" fill="#233950" font-family="Arial,sans-serif" font-size="15" font-weight="700"><tspan x="54" dy="0">Menu bar icon</tspan></text>
-<rect x="261" y="294" width="236" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
-<text x="271" y="317" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="700"><tspan x="271" dy="0">Nuamo popover</tspan></text>
-<rect x="511" y="294" width="471" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
-<text x="521" y="317" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="521" dy="0">Ready / Shield Active status; One-Way Mirror / Full Cover;</tspan><tspan x="521" dy="20">auto-detect; Start / Stop Shield; protection toggles;</tspan><tspan x="521" dy="20">Settings and Quit.</tspan></text>
-<rect x="36" y="383" width="955" height="88" rx="6" fill="#F2F0EB" stroke="none"/>
-<rect x="44" y="391" width="206" height="72" rx="5" fill="#EDE8DF" stroke="#E0DBD2"/>
-<text x="54" y="415" fill="#233950" font-family="Arial,sans-serif" font-size="15" font-weight="700"><tspan x="54" dy="0">Popover → Settings</tspan></text>
-<rect x="261" y="391" width="236" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
-<text x="271" y="414" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="700"><tspan x="271" dy="0">Settings window</tspan></text>
-<rect x="511" y="391" width="471" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
-<text x="521" y="414" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="521" dy="0">Protected Apps: list, suggestions and presets. General:</tspan><tspan x="521" dy="20">launch, language and shield behavior. Shortcuts: keyboard</tspan><tspan x="521" dy="20">controls. License: trial and activation.</tspan></text>
-<rect x="36" y="480" width="955" height="88" rx="6" fill="#F8F7F4" stroke="none"/>
-<rect x="44" y="488" width="206" height="72" rx="5" fill="#EDE8DF" stroke="#E0DBD2"/>
-<text x="54" y="512" fill="#233950" font-family="Arial,sans-serif" font-size="15" font-weight="700"><tspan x="54" dy="0">Protection starts</tspan></text>
-<rect x="261" y="488" width="236" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
-<text x="271" y="511" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="700"><tspan x="271" dy="0">Shield overlays</tspan></text>
-<rect x="511" y="488" width="471" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
-<text x="521" y="511" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="521" dy="0">System-triggered, not a navigation destination.</tspan><tspan x="521" dy="20">Protected-window cover and optional notification cover;</tspan><tspan x="521" dy="20">One-Way Mirror retains the presenter’s live view.</tspan></text>
-<text x="36" y="598" fill="#40566C" font-family="Arial,sans-serif" font-size="14" font-weight="700"><tspan x="36" dy="0">Screen Recording enables One-Way Mirror. Accessibility enables notification shielding; the opaque preview can run before</tspan><tspan x="36" dy="20">either is granted.</tspan></text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 674" width="1060" height="674" role="img" aria-labelledby="title desc"><title id="title">Nuamo’s macOS sitemap</title><desc id="desc">Nuamo’s menu bar opens a popover, which links to four Settings tabs: Protected Apps, General, Shortcuts, and License. The first-launch Welcome Guide and the system-triggered Shield Overlay are shown as distinct from everyday navigation.</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#4E6272"/></marker></defs><rect x="0" y="0" width="1060" height="674" rx="0" fill="#FDFBF7" stroke="none"/>
+<text x="36" y="37" fill="#086F65" font-family="Arial,sans-serif" font-size="13" font-weight="700"><tspan x="36" dy="0">04 / INFORMATION ARCHITECTURE</tspan></text>
+<text x="36" y="83" fill="#202A33" font-family="Georgia,sans-serif" font-size="34" font-weight="400"><tspan x="36" dy="0">Nuamo’s macOS sitemap</tspan></text>
+<text x="36" y="116" fill="#4E6272" font-family="Arial,sans-serif" font-size="15" font-weight="400"><tspan x="36" dy="0">Solid lines show navigation. Dashed lines show first-launch or system-triggered surfaces.</tspan></text>
+<rect x="36" y="134" width="988" height="1" rx="9" fill="#DCD4C6" stroke="none"/>
+<rect x="392" y="156" width="276" height="49" rx="9" fill="#243C51" stroke="#243C51"/>
+<text x="530" y="186" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="530" dy="0">Nuamo for macOS</tspan></text>
+<rect x="36" y="246" width="284" height="91" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
+<text x="178" y="274" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="178" dy="0">Welcome Guide</tspan></text>
+<text x="178" y="297" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="178" dy="0">Triggered on first launch</tspan><tspan x="178" dy="19">Not part of daily navigation</tspan></text>
+<rect x="384" y="246" width="292" height="53" rx="9" fill="#EAF2F8" stroke="#C8D8E5"/>
+<text x="530" y="278" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="530" dy="0">Menu bar icon</tspan></text>
+<rect x="740" y="246" width="284" height="91" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
+<text x="882" y="274" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="882" dy="0">Shield Overlay</tspan></text>
+<text x="882" y="297" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="882" dy="0">Appears when Shield activates</tspan><tspan x="882" dy="19">Not a destination in Settings</tspan></text>
+<polyline points="476,205 476,224 178,224 178,246" fill="none" stroke="#4E6272" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+<polyline points="530,205 530,246" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<polyline points="586,205 586,224 882,224 882,246" fill="none" stroke="#4E6272" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+<rect x="340" y="330" width="380" height="83" rx="9" fill="#EAF2F8" stroke="#C8D8E5"/>
+<text x="530" y="358" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="530" dy="0">Popover</tspan></text>
+<text x="530" y="381" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="530" dy="0">Status · Mode · Start/Stop Shield</tspan><tspan x="530" dy="19">Auto-detect · Protection toggles · Quit</tspan></text>
+<polyline points="530,299 530,330" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="36" y="356" width="284" height="134" rx="7" fill="#F3EEE4" stroke="none"/>
+<text x="53" y="381" fill="#243C51" font-family="Arial,sans-serif" font-size="15" font-weight="400"><tspan x="53" dy="0">01   Welcome</tspan><tspan x="53" dy="21">02   Protected Apps</tspan><tspan x="53" dy="21">03   Try Shield Now</tspan><tspan x="53" dy="21">04   Permissions</tspan><tspan x="53" dy="21">05   Ready</tspan></text>
+<rect x="740" y="356" width="284" height="101" rx="7" fill="#F3EEE4" stroke="none"/>
+<text x="757" y="383" fill="#243C51" font-family="Arial,sans-serif" font-size="15" font-weight="400"><tspan x="757" dy="0">Protected app cover</tspan><tspan x="757" dy="21">Optional notification cover</tspan><tspan x="757" dy="21">One-Way Mirror: local live view</tspan></text>
+<rect x="384" y="447" width="292" height="50" rx="9" fill="#EAF2F8" stroke="#C8D8E5"/>
+<text x="530" y="478" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="530" dy="0">Settings</tspan></text>
+<polyline points="530,413 530,447" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="36" y="554" width="229" height="83" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
+<text x="150.5" y="582" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="150.5" dy="0">Protected Apps</tspan></text>
+<text x="150.5" y="605" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="150.5" dy="0">App list, suggested</tspan><tspan x="150.5" dy="19">apps and presets</tspan></text>
+<polyline points="530,497 530,526 150.5,526 150.5,554" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="289" y="554" width="229" height="83" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
+<text x="403.5" y="582" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="403.5" dy="0">General</tspan></text>
+<text x="403.5" y="605" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="403.5" dy="0">Launch, language and</tspan><tspan x="403.5" dy="19">shield behavior</tspan></text>
+<polyline points="530,497 530,526 403.5,526 403.5,554" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="542" y="554" width="229" height="83" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
+<text x="656.5" y="582" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="656.5" dy="0">Shortcuts</tspan></text>
+<text x="656.5" y="605" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="656.5" dy="0">Keyboard controls</tspan></text>
+<polyline points="530,497 530,526 656.5,526 656.5,554" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="795" y="554" width="229" height="83" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
+<text x="909.5" y="582" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="909.5" dy="0">License</tspan></text>
+<text x="909.5" y="605" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="909.5" dy="0">Trial status and</tspan><tspan x="909.5" dy="19">activation</tspan></text>
+<polyline points="530,497 530,526 909.5,526 909.5,554" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/></svg>

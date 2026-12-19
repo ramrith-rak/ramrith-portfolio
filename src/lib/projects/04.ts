@@ -59,9 +59,9 @@ export const project04: CaseStudyProject = {
     {
       type: "image",
       src: "/projects/04/user-journey.svg",
-      alt: "Four-stage online demo journey covering actions, hypothesized emotions, friction, and Nuamo design responses",
+      alt: "Four-stage online demo journey with actions, hypothesized thoughts, a qualitative emotion curve, and design opportunities",
       caption:
-        "Four stages of an online demo, with mirrored projection called out as a separate scenario.",
+        "Beam’s online demo from prep to wrap-up. Thoughts and emotions are experience-based hypotheses, not interview findings.",
     },
     {
       type: "text-group",
@@ -81,9 +81,9 @@ export const project04: CaseStudyProject = {
     {
       type: "image",
       src: "/projects/04/user-flow.svg",
-      alt: "Two-lane flow showing the presenter’s actions and Nuamo’s response during setup, sharing, and recovery",
+      alt: "Flowchart branching into One-Way Mirror and Full Cover before rejoining at active protection and the end of the share",
       caption:
-        "Presenter and Nuamo swimlanes show first setup, mode choice, Shield activation, and return to work.",
+        "The flowchart separates first-time setup from the repeat presentation loop and shows where both modes rejoin.",
     },
     {
       type: "numbered-list",

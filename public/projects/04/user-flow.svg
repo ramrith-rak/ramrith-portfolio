@@ -1,45 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1035" height="620" viewBox="0 0 1035 620" role="img" aria-labelledby="title desc"><title id="title">What happens when a presenter shares their screen?</title><desc id="desc">First-time setup is separate from the repeat presentation loop. 01 · Set up once. Choose which apps to protect. Try the shield preview. Enable Screen Recording if you want One-Way Mirror.. Previews the opaque cover before permissions are granted. Accessibility is separate for notification shielding.. 02 · Choose a mode. Online call: choose One-Way Mirror. Mirrored projector: choose Full Cover.. One-Way Mirror: you see and can use the app; viewers see a cover. Full Cover: both sides see the cover.. 03 · Present. Start screen sharing. Use Start Shield if you need to turn it on manually.. With auto-detect enabled, activates the selected protection when a supported screen share is detected.. 04 · Return to work. Stop sharing. If you turned Shield on manually, use Stop Shield when done.. Disengages automatic protection when sharing ends and restores what it hid. Your app selections stay saved. Repeat from step 02 for the next presentation. If Screen Recording is skipped, use Full Cover.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#47647c"/></marker></defs><rect x="0" y="0" width="1035" height="620" rx="0" fill="#FDFCFB" stroke="none"/>
-<rect x="1" y="1" width="1033" height="618" rx="7" fill="none" stroke="#DEDAD2"/>
-<text x="36" y="40" fill="#4D6177" font-family="Arial,sans-serif" font-size="13" font-weight="700"><tspan x="36" dy="0">05 / USER FLOW</tspan></text>
-<text x="36" y="84" fill="#20262C" font-family="Georgia,sans-serif" font-size="33" font-weight="400"><tspan x="36" dy="0">What happens when a presenter shares their screen?</tspan></text>
-<text x="36" y="116" fill="#4A5460" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="36" dy="0">First-time setup is separate from the repeat presentation loop.</tspan></text>
-<rect x="36" y="145" width="955" height="36" rx="5" fill="#243548" stroke="none"/>
-<text x="50" y="167" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="13" font-weight="700"><tspan x="50" dy="0">PHASE</tspan></text>
-<text x="205" y="167" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="13" font-weight="700"><tspan x="205" dy="0">PRESENTER</tspan></text>
-<text x="585" y="167" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="13" font-weight="700"><tspan x="585" dy="0">NUAMO</tspan></text>
-<rect x="36" y="189" width="955" height="88" rx="6" fill="#F2F0EB" stroke="none"/>
-<rect x="44" y="197" width="141" height="72" rx="5" fill="#EDE8DF" stroke="#E0DBD2"/>
-<text x="54" y="221" fill="#233950" font-family="Arial,sans-serif" font-size="15" font-weight="700"><tspan x="54" dy="0">01 · Set up</tspan><tspan x="54" dy="21">once</tspan></text>
-<rect x="196" y="197" width="366" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
-<text x="206" y="220" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="206" dy="0">Choose which apps to protect. Try the shield</tspan><tspan x="206" dy="20">preview. Enable Screen Recording if you want</tspan><tspan x="206" dy="20">One-Way Mirror.</tspan></text>
-<rect x="576" y="197" width="406" height="72" rx="5" fill="#EAF2F8" stroke="#CCDCE9"/>
-<text x="586" y="220" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="586" dy="0">Previews the opaque cover before permissions are</tspan><tspan x="586" dy="20">granted. Accessibility is separate for notification</tspan><tspan x="586" dy="20">shielding.</tspan></text>
-<path d="M562 233 L574 233" fill="none" stroke="#47647c" stroke-width="1.5" marker-end="url(#arrow)"/>
-<rect x="36" y="286" width="955" height="88" rx="6" fill="#F8F7F4" stroke="none"/>
-<rect x="44" y="294" width="141" height="72" rx="5" fill="#EDE8DF" stroke="#E0DBD2"/>
-<text x="54" y="318" fill="#233950" font-family="Arial,sans-serif" font-size="15" font-weight="700"><tspan x="54" dy="0">02 · Choose a</tspan><tspan x="54" dy="21">mode</tspan></text>
-<rect x="196" y="294" width="366" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
-<text x="206" y="317" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="206" dy="0">Online call: choose One-Way Mirror. Mirrored</tspan><tspan x="206" dy="20">projector: choose Full Cover.</tspan></text>
-<rect x="576" y="294" width="406" height="72" rx="5" fill="#EAF2F8" stroke="#CCDCE9"/>
-<text x="586" y="317" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="586" dy="0">One-Way Mirror: you see and can use the app; viewers</tspan><tspan x="586" dy="20">see a cover. Full Cover: both sides see the cover.</tspan></text>
-<path d="M562 330 L574 330" fill="none" stroke="#47647c" stroke-width="1.5" marker-end="url(#arrow)"/>
-<path d="M105 274 L105 293" fill="none" stroke="#47647c" stroke-width="1.5" marker-end="url(#arrow)"/>
-<rect x="36" y="383" width="955" height="88" rx="6" fill="#F2F0EB" stroke="none"/>
-<rect x="44" y="391" width="141" height="72" rx="5" fill="#EDE8DF" stroke="#E0DBD2"/>
-<text x="54" y="415" fill="#233950" font-family="Arial,sans-serif" font-size="15" font-weight="700"><tspan x="54" dy="0">03 · Present</tspan></text>
-<rect x="196" y="391" width="366" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
-<text x="206" y="414" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="206" dy="0">Start screen sharing. Use Start Shield if you</tspan><tspan x="206" dy="20">need to turn it on manually.</tspan></text>
-<rect x="576" y="391" width="406" height="72" rx="5" fill="#EAF2F8" stroke="#CCDCE9"/>
-<text x="586" y="414" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="586" dy="0">With auto-detect enabled, activates the selected</tspan><tspan x="586" dy="20">protection when a supported screen share is detected.</tspan></text>
-<path d="M562 427 L574 427" fill="none" stroke="#47647c" stroke-width="1.5" marker-end="url(#arrow)"/>
-<path d="M105 371 L105 390" fill="none" stroke="#47647c" stroke-width="1.5" marker-end="url(#arrow)"/>
-<rect x="36" y="480" width="955" height="88" rx="6" fill="#F8F7F4" stroke="none"/>
-<rect x="44" y="488" width="141" height="72" rx="5" fill="#EDE8DF" stroke="#E0DBD2"/>
-<text x="54" y="512" fill="#233950" font-family="Arial,sans-serif" font-size="15" font-weight="700"><tspan x="54" dy="0">04 · Return to</tspan><tspan x="54" dy="21">work</tspan></text>
-<rect x="196" y="488" width="366" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
-<text x="206" y="511" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="206" dy="0">Stop sharing. If you turned Shield on manually,</tspan><tspan x="206" dy="20">use Stop Shield when done.</tspan></text>
-<rect x="576" y="488" width="406" height="72" rx="5" fill="#EAF2F8" stroke="#CCDCE9"/>
-<text x="586" y="511" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="586" dy="0">Disengages automatic protection when sharing ends and</tspan><tspan x="586" dy="20">restores what it hid. Your app selections stay saved.</tspan></text>
-<path d="M562 524 L574 524" fill="none" stroke="#47647c" stroke-width="1.5" marker-end="url(#arrow)"/>
-<path d="M105 468 L105 487" fill="none" stroke="#47647c" stroke-width="1.5" marker-end="url(#arrow)"/>
-<text x="36" y="598" fill="#40566C" font-family="Arial,sans-serif" font-size="14" font-weight="700"><tspan x="36" dy="0">Repeat from step 02 for the next presentation. If Screen Recording is skipped, use Full Cover.</tspan></text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 708" width="1060" height="708" role="img" aria-labelledby="title desc"><title id="title">Share your screen without exposing private apps</title><desc id="desc">Set up protected apps, preview the shield, and optionally grant Screen Recording for One-Way Mirror. Before each presentation, choose One-Way Mirror for an online call if permission was granted, or Full Cover for mirrored rooms or if permission was skipped. Start sharing. Shield can activate automatically or manually. End the share and return to work.</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#4E6272"/></marker></defs><rect x="0" y="0" width="1060" height="708" rx="0" fill="#FDFBF7" stroke="none"/>
+<text x="36" y="37" fill="#086F65" font-family="Arial,sans-serif" font-size="13" font-weight="700"><tspan x="36" dy="0">05 / USER FLOW</tspan></text>
+<text x="36" y="83" fill="#202A33" font-family="Georgia,sans-serif" font-size="34" font-weight="400"><tspan x="36" dy="0">Share your screen without exposing private apps</tspan></text>
+<text x="36" y="116" fill="#4E6272" font-family="Arial,sans-serif" font-size="15" font-weight="400"><tspan x="36" dy="0">One-time setup above; repeat this decision flow for each presentation.</tspan></text>
+<rect x="36" y="134" width="988" height="1" rx="9" fill="#DCD4C6" stroke="none"/>
+<rect x="36" y="152" width="988" height="48" rx="6" fill="#F3EEE4" stroke="none"/>
+<text x="51" y="181" fill="#243C51" font-family="Arial,sans-serif" font-size="15" font-weight="700"><tspan x="51" dy="0">ONCE  ·  Choose apps to protect  →  Try Shield preview  →  Enable Screen Recording for One-Way Mirror</tspan></text>
+<rect x="401" y="219" width="258" height="43" rx="9" fill="#243C51" stroke="#243C51"/>
+<text x="530" y="246" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="530" dy="0">Ready to present</tspan></text>
+<polygon points="530,286 704,326 530,366 356,326" fill="#F3EEE4" stroke="#C6AE89"/>
+<text x="530" y="332" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="530" dy="0">Which viewing context?</tspan></text>
+<polyline points="530,262 530,286" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="74" y="409" width="410" height="82" rx="9" fill="#EAF2F8" stroke="#C8D8E5"/>
+<text x="279" y="437" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="279" dy="0">One-Way Mirror</tspan></text>
+<text x="279" y="460" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="279" dy="0">Presenter: app stays live</tspan><tspan x="279" dy="19">Remote viewers: opaque cover</tspan></text>
+<rect x="576" y="409" width="410" height="82" rx="9" fill="#EAF2F8" stroke="#C8D8E5"/>
+<text x="781" y="437" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="781" dy="0">Full Cover</tspan></text>
+<text x="781" y="460" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="781" dy="0">Presenter and viewers: opaque cover</tspan><tspan x="781" dy="19">Also available without Screen Recording</tspan></text>
+<polyline points="356,326 279,326 279,409" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<polyline points="704,326 781,326 781,409" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="166" y="362" fill="#4E6272" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle"><tspan x="166" dy="0">Online call</tspan><tspan x="166" dy="18">Screen Recording granted</tspan></text>
+<text x="904" y="362" fill="#4E6272" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle"><tspan x="904" dy="0">Mirrored display</tspan><tspan x="904" dy="18">or permission skipped</tspan></text>
+<rect x="275" y="538" width="510" height="76" rx="9" fill="#E8F4EF" stroke="#C1DED0"/>
+<text x="530" y="566" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="530" dy="0">Start presenting → Shield active</tspan></text>
+<text x="530" y="589" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="530" dy="0">Auto-detect when available, or choose Start Shield manually.</tspan></text>
+<polyline points="279,491 279,515 416,515 416,538" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<polyline points="781,491 781,515 644,515 644,538" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="275" y="647" width="510" height="40" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
+<text x="530" y="673" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="530" dy="0">End share → Return to work</tspan></text>
+<polyline points="530,614 530,647" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="803" y="651" fill="#4E6272" font-family="Arial,sans-serif" font-size="13" font-weight="400"><tspan x="803" dy="0">If started manually, use</tspan><tspan x="803" dy="18">Stop Shield when done.</tspan></text></svg>
