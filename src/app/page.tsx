@@ -13,20 +13,21 @@ type HomeProjectMeta = {
   };
   ctaLabel: string;
   ctaAriaLabel?: string;
-  external?: boolean;
+  secondaryLabel?: string;
 };
 
 const HOME_PROJECT_META: Record<string, HomeProjectMeta> = {
   "04": {
     title: "NUAMO",
-    category: "Website design",
+    category: "macOS App & Web Product",
     summary: "I designed a side-by-side demo to show what stays private during screen sharing.",
     image: {
       src: "/projects/04/web-hero.png",
       alt: "NUAMO website comparing a presenter’s private chat with the audience’s view",
     },
-    ctaLabel: "Visit nuamoapp.com",
-    external: true,
+    ctaLabel: "Read case study",
+    ctaAriaLabel: "Read case study for NUAMO",
+    secondaryLabel: "Visit nuamoapp.com",
   },
   "01": {
     title: "Thailand Post",
@@ -142,10 +143,19 @@ export default function Home() {
 
               <div className="v4-details">
                 <p className="v4-copy">{meta.summary}</p>
-                {meta.external ? (
-                  <a className="v4-link" href={externalHref}>
-                    {meta.ctaLabel} <span aria-hidden="true">↗</span>
-                  </a>
+                {meta.secondaryLabel ? (
+                  <div className="v4-links flex-wrap gap-x-6 gap-y-2 mt-3.5">
+                    <Link
+                      className="v4-link !mt-0"
+                      aria-label={meta.ctaAriaLabel}
+                      href={`/projects/${project.id}`}
+                    >
+                      {meta.ctaLabel} <span aria-hidden="true">↗</span>
+                    </Link>
+                    <a className="v4-link !mt-0 text-[#52524E]" href={externalHref}>
+                      {meta.secondaryLabel} <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
                 ) : (
                   <Link
                     className="v4-link"
