@@ -1,92 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 600" width="1240" height="600" role="img" aria-label="Nuamo macOS App Information Architecture and Sitemap">
-  <defs>
-    <style>
-      .serif { font-family: Georgia, "Crimson Pro", "Times New Roman", serif; }
-      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
-      .sans { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
-      .kicker { font-size: 11px; letter-spacing: 0.14em; fill: #575B66; text-transform: uppercase; }
-      .title { font-size: 28px; font-weight: 400; fill: #1A1C20; }
-      .root-txt { font-size: 12.5px; font-weight: 600; letter-spacing: 0.08em; fill: #FDFCFB; text-transform: uppercase; }
-      .col-title { font-size: 15px; font-weight: 500; fill: #1A1C20; }
-      .col-sub { font-size: 10.5px; letter-spacing: 0.08em; fill: #575B66; text-transform: uppercase; }
-      .sec { font-size: 12.5px; font-weight: 600; fill: #1A1C20; }
-      .leaf { font-size: 12px; fill: #575B66; }
-    </style>
-  </defs>
-
-  <rect width="1240" height="600" rx="2" fill="#FDFCFB"/>
-  <rect x="0.5" y="0.5" width="1239" height="599" rx="2" fill="none" stroke="#E6E3DD"/>
-
-  <text x="52" y="48" class="mono kicker">04 / Information Architecture (macOS App Sitemap)</text>
-  <text x="52" y="82" class="serif title">Nuamo macOS App Structure &amp; Navigation Hierarchy</text>
-  <line x1="52" y1="104" x2="1188" y2="104" stroke="#1A1C20" stroke-width="1"/>
-
-  <!-- Root -->
-  <rect x="450" y="126" width="340" height="44" rx="2" fill="#1A1C20"/>
-  <text x="620" y="153" text-anchor="middle" class="mono root-txt">Menu Bar Status Item (Nuamo)</text>
-
-  <!-- Hairline connectors -->
-  <path d="M620 170 L620 196 M174 196 L1066 196 M174 196 L174 222 M471 196 L471 222 M769 196 L769 222 M1066 196 L1066 222" fill="none" stroke="#9498A3" stroke-width="1"/>
-
-  <!-- Branch 1: Popover -->
-  <rect x="52" y="222" width="244" height="56" rx="2" fill="#F2F6FA" stroke="#9BB7D4"/>
-  <text x="174" y="246" text-anchor="middle" class="serif col-title">1. Menu Bar Popover</text>
-  <text x="174" y="265" text-anchor="middle" class="mono col-sub">Primary Daily Control</text>
-
-  <rect x="52" y="292" width="244" height="266" rx="2" fill="#FDFCFB" stroke="#E6E3DD"/>
-  <text x="70" y="322" class="sans sec">Live Status &amp; Mode</text>
-  <text x="70" y="342" class="sans leaf">• Off / Armed / Protected</text>
-  <text x="70" y="362" class="sans leaf">• One-Way Mirror / Full Cover</text>
-  <text x="70" y="382" class="sans leaf">• Auto-Detect Screen Share</text>
-  <line x1="70" y1="402" x2="278" y2="402" stroke="#E6E3DD"/>
-  <text x="70" y="428" class="sans sec">Quick Toggles</text>
-  <text x="70" y="448" class="sans leaf">• Protected Apps (+ Override)</text>
-  <text x="70" y="468" class="sans leaf">• Notification Banner Shield</text>
-  <text x="70" y="488" class="sans leaf">• Hide Desktop Icons</text>
-  <text x="70" y="508" class="sans leaf">• Open Settings / Quit</text>
-
-  <!-- Branch 2: Welcome Guide -->
-  <rect x="349" y="222" width="244" height="56" rx="2" fill="#F6F4F0" stroke="#D6D2C9"/>
-  <text x="471" y="246" text-anchor="middle" class="serif col-title">2. Welcome Guide</text>
-  <text x="471" y="265" text-anchor="middle" class="mono col-sub">First-Launch Onboarding</text>
-
-  <rect x="349" y="292" width="244" height="266" rx="2" fill="#FDFCFB" stroke="#E6E3DD"/>
-  <text x="367" y="322" class="sans sec">Step 1 · Overview</text>
-  <text x="367" y="341" class="sans leaf">TH/EN switch &amp; One-Way model</text>
-  <text x="367" y="376" class="sans sec">Step 2 · Protected Apps</text>
-  <text x="367" y="395" class="sans leaf">Installed-app smart suggestions</text>
-  <text x="367" y="430" class="sans sec">Step 3 · Permissions</text>
-  <text x="367" y="449" class="sans leaf">Screen Recording &amp; Accessibility</text>
-  <text x="367" y="484" class="sans sec">Step 4 · Interactive Preview</text>
-  <text x="367" y="503" class="sans leaf">Test shield before first call</text>
-
-  <!-- Branch 3: Settings -->
-  <rect x="647" y="222" width="244" height="56" rx="2" fill="#F6F4F0" stroke="#D6D2C9"/>
-  <text x="769" y="246" text-anchor="middle" class="serif col-title">3. Settings Window</text>
-  <text x="769" y="265" text-anchor="middle" class="mono col-sub">4 Configuration Tabs</text>
-
-  <rect x="647" y="292" width="244" height="266" rx="2" fill="#FDFCFB" stroke="#E6E3DD"/>
-  <text x="665" y="322" class="sans sec">Protected Apps</text>
-  <text x="665" y="341" class="sans leaf">App list, presets &amp; window rules</text>
-  <text x="665" y="376" class="sans sec">General</text>
-  <text x="665" y="395" class="sans leaf">Display-scoped, Login, Updates</text>
-  <text x="665" y="430" class="sans sec">Shortcuts</text>
-  <text x="665" y="449" class="sans leaf">Emergency Shield &amp; Quick Peek</text>
-  <text x="665" y="484" class="sans sec">License</text>
-  <text x="665" y="503" class="sans leaf">14-day trial &amp; offline key entry</text>
-
-  <!-- Branch 4: Live Overlay Layer -->
-  <rect x="944" y="222" width="244" height="56" rx="2" fill="#F6F4F0" stroke="#D6D2C9"/>
-  <text x="1066" y="246" text-anchor="middle" class="serif col-title">4. Active Shield Layer</text>
-  <text x="1066" y="265" text-anchor="middle" class="mono col-sub">System Overlay Surfaces</text>
-
-  <rect x="944" y="292" width="244" height="266" rx="2" fill="#FDFCFB" stroke="#E6E3DD"/>
-  <text x="962" y="322" class="sans sec">Shield Overlay</text>
-  <text x="962" y="341" class="sans leaf">Frosted cover over hidden apps</text>
-  <text x="962" y="376" class="sans sec">One-Way Mirror Preview</text>
-  <text x="962" y="395" class="sans leaf">Owner-only live window layer</text>
-  <text x="962" y="430" class="sans sec">Notification Cover</text>
-  <text x="962" y="449" class="sans leaf">Per-app macOS banner shield</text>
-  <text x="962" y="484" class="sans sec">Context Menu</text>
-  <text x="962" y="503" class="sans leaf">Right-click quick toggle &amp; status</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1035" height="620" viewBox="0 0 1035 620" role="img" aria-labelledby="title desc"><title id="title">What the presenter can open and configure</title><desc id="desc">Daily controls live in the menu bar. First-run onboarding and system overlays are triggered separately. First launch. Welcome Guide. 1. Welcome  →  2. Protected Apps  →  3. Try Shield Now  →  4. Permissions  →  5. Ready.. Menu bar icon. Nuamo popover. Ready / Shield Active status; One-Way Mirror / Full Cover; auto-detect; Start / Stop Shield; protection toggles; Settings and Quit.. Popover → Settings. Settings window. Protected Apps: list, suggestions and presets. General: launch, language and shield behavior. Shortcuts: keyboard controls. License: trial and activation.. Protection starts. Shield overlays. System-triggered, not a navigation destination. Protected-window cover and optional notification cover; One-Way Mirror retains the presenter’s live view. Screen Recording enables One-Way Mirror. Accessibility enables notification shielding; the opaque preview can run before either is granted.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#47647c"/></marker></defs><rect x="0" y="0" width="1035" height="620" rx="0" fill="#FDFCFB" stroke="none"/>
+<rect x="1" y="1" width="1033" height="618" rx="7" fill="none" stroke="#DEDAD2"/>
+<text x="36" y="40" fill="#4D6177" font-family="Arial,sans-serif" font-size="13" font-weight="700"><tspan x="36" dy="0">04 / INFORMATION ARCHITECTURE</tspan></text>
+<text x="36" y="84" fill="#20262C" font-family="Georgia,sans-serif" font-size="33" font-weight="400"><tspan x="36" dy="0">What the presenter can open and configure</tspan></text>
+<text x="36" y="116" fill="#4A5460" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="36" dy="0">Daily controls live in the menu bar. First-run onboarding and system overlays are triggered separately.</tspan></text>
+<rect x="36" y="145" width="955" height="36" rx="5" fill="#243548" stroke="none"/>
+<text x="50" y="167" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="13" font-weight="700"><tspan x="50" dy="0">ENTRY POINT</tspan></text>
+<text x="270" y="167" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="13" font-weight="700"><tspan x="270" dy="0">SURFACE</tspan></text>
+<text x="520" y="167" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="13" font-weight="700"><tspan x="520" dy="0">CONTENTS</tspan></text>
+<rect x="36" y="189" width="955" height="88" rx="6" fill="#F2F0EB" stroke="none"/>
+<rect x="44" y="197" width="206" height="72" rx="5" fill="#EDE8DF" stroke="#E0DBD2"/>
+<text x="54" y="221" fill="#233950" font-family="Arial,sans-serif" font-size="15" font-weight="700"><tspan x="54" dy="0">First launch</tspan></text>
+<rect x="261" y="197" width="236" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
+<text x="271" y="220" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="700"><tspan x="271" dy="0">Welcome Guide</tspan></text>
+<rect x="511" y="197" width="471" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
+<text x="521" y="220" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="521" dy="0">1. Welcome → 2. Protected Apps → 3. Try Shield Now → 4.</tspan><tspan x="521" dy="20">Permissions → 5. Ready.</tspan></text>
+<rect x="36" y="286" width="955" height="88" rx="6" fill="#F8F7F4" stroke="none"/>
+<rect x="44" y="294" width="206" height="72" rx="5" fill="#EDE8DF" stroke="#E0DBD2"/>
+<text x="54" y="318" fill="#233950" font-family="Arial,sans-serif" font-size="15" font-weight="700"><tspan x="54" dy="0">Menu bar icon</tspan></text>
+<rect x="261" y="294" width="236" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
+<text x="271" y="317" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="700"><tspan x="271" dy="0">Nuamo popover</tspan></text>
+<rect x="511" y="294" width="471" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
+<text x="521" y="317" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="521" dy="0">Ready / Shield Active status; One-Way Mirror / Full Cover;</tspan><tspan x="521" dy="20">auto-detect; Start / Stop Shield; protection toggles;</tspan><tspan x="521" dy="20">Settings and Quit.</tspan></text>
+<rect x="36" y="383" width="955" height="88" rx="6" fill="#F2F0EB" stroke="none"/>
+<rect x="44" y="391" width="206" height="72" rx="5" fill="#EDE8DF" stroke="#E0DBD2"/>
+<text x="54" y="415" fill="#233950" font-family="Arial,sans-serif" font-size="15" font-weight="700"><tspan x="54" dy="0">Popover → Settings</tspan></text>
+<rect x="261" y="391" width="236" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
+<text x="271" y="414" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="700"><tspan x="271" dy="0">Settings window</tspan></text>
+<rect x="511" y="391" width="471" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
+<text x="521" y="414" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="521" dy="0">Protected Apps: list, suggestions and presets. General:</tspan><tspan x="521" dy="20">launch, language and shield behavior. Shortcuts: keyboard</tspan><tspan x="521" dy="20">controls. License: trial and activation.</tspan></text>
+<rect x="36" y="480" width="955" height="88" rx="6" fill="#F8F7F4" stroke="none"/>
+<rect x="44" y="488" width="206" height="72" rx="5" fill="#EDE8DF" stroke="#E0DBD2"/>
+<text x="54" y="512" fill="#233950" font-family="Arial,sans-serif" font-size="15" font-weight="700"><tspan x="54" dy="0">Protection starts</tspan></text>
+<rect x="261" y="488" width="236" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
+<text x="271" y="511" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="700"><tspan x="271" dy="0">Shield overlays</tspan></text>
+<rect x="511" y="488" width="471" height="72" rx="5" fill="#FDFCFB" stroke="#E0DBD2"/>
+<text x="521" y="511" fill="#262F38" font-family="Arial,sans-serif" font-size="14" font-weight="400"><tspan x="521" dy="0">System-triggered, not a navigation destination.</tspan><tspan x="521" dy="20">Protected-window cover and optional notification cover;</tspan><tspan x="521" dy="20">One-Way Mirror retains the presenter’s live view.</tspan></text>
+<text x="36" y="598" fill="#40566C" font-family="Arial,sans-serif" font-size="14" font-weight="700"><tspan x="36" dy="0">Screen Recording enables One-Way Mirror. Accessibility enables notification shielding; the opaque preview can run before</tspan><tspan x="36" dy="20">either is granted.</tspan></text></svg>

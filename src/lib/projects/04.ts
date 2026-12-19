@@ -45,8 +45,8 @@ export const project04: CaseStudyProject = {
       type: "text-group",
       heading: "Target User & Journey Mapping",
       paragraphs: [
-        "To keep the product focused on real meeting behavior rather than abstract features, I synthesized a proto-persona and mapped a five-stage screen-sharing journey (Before Call, Start Sharing, Mid-Call Interruption, Room Projector, and After Call).",
-        "Mapping the emotional drop during mid-call interruptions clarified two core requirements: protection has to engage automatically without relying on memory, and the presenter still needs a way to read and reply to private messages during online calls.",
+        "To keep the product focused on real meeting behavior rather than abstract features, I synthesized a proto-persona and mapped a four-stage online screen-sharing journey (Prepare, Start Sharing, Keep Presenting, and Wrap Up). I treat an in-room mirrored projector as a separate scenario, not a step in the online journey.",
+        "Treating mid-call anxiety as a design hypothesis clarified two core requirements: protection has to engage automatically without relying on memory, and the presenter still needs a way to read and reply to private messages during online calls.",
       ],
     },
     {
@@ -59,31 +59,31 @@ export const project04: CaseStudyProject = {
     {
       type: "image",
       src: "/projects/04/user-journey.svg",
-      alt: "Five-stage user journey map showing actions, emotional curve, pain points, and Nuamo solutions",
+      alt: "Four-stage online demo journey covering actions, hypothesized emotions, friction, and Nuamo design responses",
       caption:
-        "Five-stage user journey map tracing where privacy breaks down during live demos and how each Nuamo capability responds.",
+        "Four stages of an online demo, with mirrored projection called out as a separate scenario.",
     },
     {
       type: "text-group",
       heading: "Information Architecture & User Flow",
       paragraphs: [
-        "A menu bar utility should stay out of the way until needed. I organized the macOS app sitemap into four clear surfaces under the Menu Bar Status Item: a compact Popover for daily toggles, a 4-step Welcome Guide for first-launch permissions, a 4-tab Settings window, and the active Shield Overlay layer.",
-        "I then mapped the end-to-end presenter user flow from first setup through live screen sharing, covering the user's decision between online calls (One-Way Mirror) and in-room projectors (Full Cover), as well as what happens after sharing ends.",
+        "A menu bar utility should stay out of the way until needed. The menu bar opens a popover for daily controls and links to four Settings tabs. The five-step Welcome Guide runs at first launch, while Shield Overlay appears in response to protection being activated, not as a navigation destination.",
+        "The flow separates one-time setup from the repeat presentation loop and distinguishes what the presenter does from what Nuamo does. One-Way Mirror separates presenter and viewer views on online calls; Full Cover is the alternative for a mirrored projector.",
       ],
     },
     {
       type: "image",
       src: "/projects/04/information-architecture.svg",
-      alt: "Information architecture of the Nuamo macOS app under the Menu Bar Status Item",
+      alt: "Nuamo information architecture showing first launch, menu bar navigation, Settings, and system-triggered overlays",
       caption:
         "macOS app information architecture separating daily menu bar controls from onboarding, settings, and live overlay surfaces.",
     },
     {
       type: "image",
       src: "/projects/04/user-flow.svg",
-      alt: "Presenter user flow from first setup through live screen sharing and post-call return",
+      alt: "Two-lane flow showing the presenter’s actions and Nuamo’s response during setup, sharing, and recovery",
       caption:
-        "Presenter user flow tracing user actions and decisions across online calls, in-room projectors, and post-call recovery.",
+        "Presenter and Nuamo swimlanes show first setup, mode choice, Shield activation, and return to work.",
     },
     {
       type: "numbered-list",
@@ -121,7 +121,7 @@ export const project04: CaseStudyProject = {
           src: "/projects/04/app-permissions.jpg",
           alt: "Nuamo permission onboarding comparing Full Cover and One-Way Mirror",
           caption:
-            "Step 3: Explains why Screen Recording and Accessibility are requested and confirms 100% local processing.",
+            "Step 4: Explains why Screen Recording and Accessibility are requested, after the optional Shield preview.",
         },
       ],
     },
