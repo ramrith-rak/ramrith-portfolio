@@ -20,7 +20,7 @@ const HOME_PROJECT_META: Record<string, HomeProjectMeta> = {
   "04": {
     title: "NUAMO",
     category: "macOS App & Web Product",
-    summary: "I designed a side-by-side demo to show what stays private during screen sharing.",
+    summary: "I designed and built Nuamo, a Mac app that lets you share your whole screen without showing private chats.",
     image: {
       src: "/projects/04/web-hero.png",
       alt: "NUAMO website comparing a presenter’s private chat with the audience’s view",
