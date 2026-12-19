@@ -5,27 +5,27 @@
 <rect x="36" y="134" width="988" height="1" rx="9" fill="#DCD4C6" stroke="none"/>
 <rect x="36" y="152" width="988" height="48" rx="6" fill="#F3EEE4" stroke="none"/>
 <text x="51" y="181" fill="#243C51" font-family="Arial,sans-serif" font-size="15" font-weight="700"><tspan x="51" dy="0">ONCE  ·  Choose apps to protect  →  Try Shield preview  →  Enable Screen Recording for One-Way Mirror</tspan></text>
-<rect x="401" y="219" width="258" height="43" rx="9" fill="#243C51" stroke="#243C51"/>
+<rect x="421" y="219" width="218" height="43" rx="9" fill="#243C51" stroke="#243C51"/>
 <text x="530" y="246" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="530" dy="0">Ready to present</tspan></text>
-<polygon points="530,286 704,326 530,366 356,326" fill="#F3EEE4" stroke="#C6AE89"/>
+<polygon points="530,286 678,326 530,366 382,326" fill="#F3EEE4" stroke="#C6AE89"/>
 <text x="530" y="332" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="530" dy="0">Which viewing context?</tspan></text>
 <polyline points="530,262 530,286" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
-<rect x="74" y="409" width="410" height="82" rx="9" fill="#EAF2F8" stroke="#C8D8E5"/>
+<rect x="129" y="409" width="300" height="76" rx="9" fill="#EAF2F8" stroke="#C8D8E5"/>
 <text x="279" y="437" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="279" dy="0">One-Way Mirror</tspan></text>
 <text x="279" y="460" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="279" dy="0">Presenter: app stays live</tspan><tspan x="279" dy="19">Remote viewers: opaque cover</tspan></text>
-<rect x="576" y="409" width="410" height="82" rx="9" fill="#EAF2F8" stroke="#C8D8E5"/>
+<rect x="621" y="409" width="320" height="76" rx="9" fill="#EAF2F8" stroke="#C8D8E5"/>
 <text x="781" y="437" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="781" dy="0">Full Cover</tspan></text>
 <text x="781" y="460" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="781" dy="0">Presenter and viewers: opaque cover</tspan><tspan x="781" dy="19">Also available without Screen Recording</tspan></text>
-<polyline points="356,326 279,326 279,409" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
-<polyline points="704,326 781,326 781,409" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<polyline points="382,326 279,326 279,409" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<polyline points="678,326 781,326 781,409" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
 <text x="166" y="362" fill="#4E6272" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle"><tspan x="166" dy="0">Online call</tspan><tspan x="166" dy="18">Screen Recording granted</tspan></text>
 <text x="904" y="362" fill="#4E6272" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle"><tspan x="904" dy="0">Mirrored display</tspan><tspan x="904" dy="18">or permission skipped</tspan></text>
-<rect x="275" y="538" width="510" height="76" rx="9" fill="#E8F4EF" stroke="#C1DED0"/>
+<rect x="310" y="538" width="440" height="68" rx="9" fill="#E8F4EF" stroke="#C1DED0"/>
 <text x="530" y="566" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="530" dy="0">Start presenting → Shield active</tspan></text>
 <text x="530" y="589" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="530" dy="0">Auto-detect when available, or choose Start Shield manually.</tspan></text>
-<polyline points="279,491 279,515 416,515 416,538" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
-<polyline points="781,491 781,515 644,515 644,538" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
-<rect x="275" y="647" width="510" height="40" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
+<polyline points="279,485 279,515 416,515 416,538" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<polyline points="781,485 781,515 644,515 644,538" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="355" y="647" width="350" height="40" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
 <text x="530" y="673" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="530" dy="0">End share → Return to work</tspan></text>
-<polyline points="530,614 530,647" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<polyline points="530,606 530,647" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
 <text x="803" y="651" fill="#4E6272" font-family="Arial,sans-serif" font-size="13" font-weight="400"><tspan x="803" dy="0">If started manually, use</tspan><tspan x="803" dy="18">Stop Shield when done.</tspan></text></svg>

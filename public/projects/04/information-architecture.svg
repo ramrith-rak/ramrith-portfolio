@@ -3,20 +3,20 @@
 <text x="36" y="83" fill="#202A33" font-family="Georgia,sans-serif" font-size="34" font-weight="400"><tspan x="36" dy="0">Nuamo’s macOS sitemap</tspan></text>
 <text x="36" y="116" fill="#4E6272" font-family="Arial,sans-serif" font-size="15" font-weight="400"><tspan x="36" dy="0">Solid lines show navigation. Dashed lines show first-launch or system-triggered surfaces.</tspan></text>
 <rect x="36" y="134" width="988" height="1" rx="9" fill="#DCD4C6" stroke="none"/>
-<rect x="392" y="156" width="276" height="49" rx="9" fill="#243C51" stroke="#243C51"/>
+<rect x="417" y="156" width="226" height="49" rx="9" fill="#243C51" stroke="#243C51"/>
 <text x="530" y="186" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="530" dy="0">Nuamo for macOS</tspan></text>
-<rect x="36" y="246" width="284" height="91" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
+<rect x="49" y="246" width="258" height="82" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
 <text x="178" y="274" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="178" dy="0">Welcome Guide</tspan></text>
 <text x="178" y="297" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="178" dy="0">Triggered on first launch</tspan><tspan x="178" dy="19">Not part of daily navigation</tspan></text>
-<rect x="384" y="246" width="292" height="53" rx="9" fill="#EAF2F8" stroke="#C8D8E5"/>
+<rect x="419" y="246" width="222" height="53" rx="9" fill="#EAF2F8" stroke="#C8D8E5"/>
 <text x="530" y="278" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="530" dy="0">Menu bar icon</tspan></text>
-<rect x="740" y="246" width="284" height="91" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
+<rect x="753" y="246" width="258" height="82" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
 <text x="882" y="274" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="882" dy="0">Shield Overlay</tspan></text>
 <text x="882" y="297" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="882" dy="0">Appears when Shield activates</tspan><tspan x="882" dy="19">Not a destination in Settings</tspan></text>
 <polyline points="476,205 476,224 178,224 178,246" fill="none" stroke="#4E6272" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arr)"/>
 <polyline points="530,205 530,246" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
 <polyline points="586,205 586,224 882,224 882,246" fill="none" stroke="#4E6272" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arr)"/>
-<rect x="340" y="330" width="380" height="83" rx="9" fill="#EAF2F8" stroke="#C8D8E5"/>
+<rect x="363" y="330" width="334" height="77" rx="9" fill="#EAF2F8" stroke="#C8D8E5"/>
 <text x="530" y="358" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="530" dy="0">Popover</tspan></text>
 <text x="530" y="381" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="530" dy="0">Status · Mode · Start/Stop Shield</tspan><tspan x="530" dy="19">Auto-detect · Protection toggles · Quit</tspan></text>
 <polyline points="530,299 530,330" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
@@ -24,22 +24,22 @@
 <text x="53" y="381" fill="#243C51" font-family="Arial,sans-serif" font-size="15" font-weight="400"><tspan x="53" dy="0">01   Welcome</tspan><tspan x="53" dy="21">02   Protected Apps</tspan><tspan x="53" dy="21">03   Try Shield Now</tspan><tspan x="53" dy="21">04   Permissions</tspan><tspan x="53" dy="21">05   Ready</tspan></text>
 <rect x="740" y="356" width="284" height="101" rx="7" fill="#F3EEE4" stroke="none"/>
 <text x="757" y="383" fill="#243C51" font-family="Arial,sans-serif" font-size="15" font-weight="400"><tspan x="757" dy="0">Protected app cover</tspan><tspan x="757" dy="21">Optional notification cover</tspan><tspan x="757" dy="21">One-Way Mirror: local live view</tspan></text>
-<rect x="384" y="447" width="292" height="50" rx="9" fill="#EAF2F8" stroke="#C8D8E5"/>
+<rect x="433.5" y="447" width="193" height="50" rx="9" fill="#EAF2F8" stroke="#C8D8E5"/>
 <text x="530" y="478" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="530" dy="0">Settings</tspan></text>
-<polyline points="530,413 530,447" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
-<rect x="36" y="554" width="229" height="83" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
+<polyline points="530,407 530,447" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="55" y="554" width="191" height="75" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
 <text x="150.5" y="582" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="150.5" dy="0">Protected Apps</tspan></text>
 <text x="150.5" y="605" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="150.5" dy="0">App list, suggested</tspan><tspan x="150.5" dy="19">apps and presets</tspan></text>
 <polyline points="530,497 530,526 150.5,526 150.5,554" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
-<rect x="289" y="554" width="229" height="83" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
+<rect x="308" y="554" width="191" height="75" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
 <text x="403.5" y="582" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="403.5" dy="0">General</tspan></text>
 <text x="403.5" y="605" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="403.5" dy="0">Launch, language and</tspan><tspan x="403.5" dy="19">shield behavior</tspan></text>
 <polyline points="530,497 530,526 403.5,526 403.5,554" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
-<rect x="542" y="554" width="229" height="83" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
+<rect x="566" y="554" width="181" height="66" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
 <text x="656.5" y="582" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="656.5" dy="0">Shortcuts</tspan></text>
 <text x="656.5" y="605" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="656.5" dy="0">Keyboard controls</tspan></text>
 <polyline points="530,497 530,526 656.5,526 656.5,554" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/>
-<rect x="795" y="554" width="229" height="83" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
+<rect x="818" y="554" width="183" height="75" rx="9" fill="#FDFBF7" stroke="#DCD4C6"/>
 <text x="909.5" y="582" fill="#202A33" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle"><tspan x="909.5" dy="0">License</tspan></text>
 <text x="909.5" y="605" fill="#4E6272" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="middle"><tspan x="909.5" dy="0">Trial status and</tspan><tspan x="909.5" dy="19">activation</tspan></text>
 <polyline points="530,497 530,526 909.5,526 909.5,554" fill="none" stroke="#4E6272" stroke-width="1.6" marker-end="url(#arr)"/></svg>
