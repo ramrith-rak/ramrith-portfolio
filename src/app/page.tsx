@@ -1,3 +1,4 @@
+import { ArrowDown, ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { PROJECTS, RESUME_PATH } from "@/lib/data";
 import { asset } from "@/lib/utils";
@@ -77,7 +78,7 @@ export default function Home() {
           </p>
           <div className="v4-links">
             <a className="v4-link v4-primary" href="#work">
-              View work <span aria-hidden="true">↓</span>
+              View work <ArrowDown className="v4-link-icon" aria-hidden="true" focusable="false" />
             </a>
             <a
               className="v4-link"
@@ -85,7 +86,7 @@ export default function Home() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Resume <span aria-hidden="true">↓</span>
+              Resume <ArrowDown className="v4-link-icon" aria-hidden="true" focusable="false" />
             </a>
           </div>
         </div>
@@ -150,10 +151,10 @@ export default function Home() {
                       aria-label={meta.ctaAriaLabel}
                       href={`/projects/${project.id}`}
                     >
-                      {meta.ctaLabel} <span aria-hidden="true">↗</span>
+                      {meta.ctaLabel} <ArrowUpRight className="v4-link-icon" aria-hidden="true" focusable="false" />
                     </Link>
                     <a className="v4-link !mt-0 text-[#52524E]" href={externalHref}>
-                      {meta.secondaryLabel} <span aria-hidden="true">↗</span>
+                      {meta.secondaryLabel} <ArrowUpRight className="v4-link-icon" aria-hidden="true" focusable="false" />
                     </a>
                   </div>
                 ) : (
@@ -162,7 +163,7 @@ export default function Home() {
                     aria-label={meta.ctaAriaLabel}
                     href={`/projects/${project.id}`}
                   >
-                    {meta.ctaLabel} <span aria-hidden="true">↗</span>
+                    {meta.ctaLabel} <ArrowUpRight className="v4-link-icon" aria-hidden="true" focusable="false" />
                   </Link>
                 )}
               </div>

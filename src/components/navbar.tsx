@@ -1,5 +1,6 @@
 "use client";
 
+import { ArrowDownRight } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -41,11 +42,11 @@ export function Navbar() {
       </Link>
       {isHome ? (
         <a className="v4-link" href={contactHref}>
-          Contact <span aria-hidden="true">↘</span>
+          Contact <ArrowDownRight className="v4-link-icon" aria-hidden="true" focusable="false" />
         </a>
       ) : (
         <Link className="v4-link" href={contactHref}>
-          Contact <span aria-hidden="true">↘</span>
+          Contact <ArrowDownRight className="v4-link-icon" aria-hidden="true" focusable="false" />
         </Link>
       )}
     </nav>

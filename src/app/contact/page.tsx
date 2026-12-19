@@ -71,7 +71,7 @@ export default function Contact() {
               href="mailto:ramrith.rak@gmail.com"
               className="v4-link v4-primary w-fit"
             >
-              Send Message <span aria-hidden="true">↗</span>
+              Send Message <ArrowUpRight className="v4-link-icon" aria-hidden="true" focusable="false" />
             </a>
           </div>
         </section>

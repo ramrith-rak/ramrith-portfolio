@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { PROJECTS } from "@/lib/data";
@@ -45,7 +46,7 @@ export default function Projects() {
                 href={`/projects/${project.id}`}
                 aria-label={`Read case study for ${project.title}`}
               >
-                Read case study <span aria-hidden="true">↗</span>
+                Read case study <ArrowUpRight className="v4-link-icon" aria-hidden="true" focusable="false" />
               </Link>
             </div>
           </article>

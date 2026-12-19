@@ -127,6 +127,12 @@
     text-decoration-thickness: 1px;
   }
 
+  .v4-link > .v4-link-icon {
+    inline-size: 1em;
+    block-size: 1em;
+    flex: none;
+  }
+
   .v4-nav a {
     text-decoration: none;
   }
@@ -334,10 +340,10 @@
   }
 
   @media (prefers-reduced-motion: no-preference) {
-    .v4-link span {
+    .v4-link > svg {
       transition: transform 0.2s;
     }
-    .v4-link:is(:hover, :focus-visible) span {
+    .v4-link:is(:hover, :focus-visible) > svg {
       transform: translateY(2px);
     }
   }

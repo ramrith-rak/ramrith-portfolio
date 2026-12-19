@@ -1,3 +1,4 @@
+import { ArrowDown, ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ClickableImage } from "@/components/image-lightbox";
@@ -39,13 +40,13 @@ export default function About() {
                 rel="noopener noreferrer"
                 className="v4-link v4-primary"
               >
-                Download Resume <span aria-hidden="true">↓</span>
+                Download Resume <ArrowDown className="v4-link-icon" aria-hidden="true" focusable="false" />
               </a>
               <Link
                 href="/contact"
                 className="v4-link"
               >
-                Get in Touch <span aria-hidden="true">→</span>
+                Get in Touch <ArrowRight className="v4-link-icon" aria-hidden="true" focusable="false" />
               </Link>
             </div>
           </div>

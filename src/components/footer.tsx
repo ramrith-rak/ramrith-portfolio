@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "lucide-react";
 const SOCIAL_LINKS = [
   { name: "LinkedIn", href: "https://linkedin.com/in/ramrith-rak" },
   { name: "GitHub", href: "https://github.com/ramrith-rak" },
@@ -11,7 +12,7 @@ export function Footer() {
         <div className="v4-footer-inner">
           <h2 className="v4-h2 v4-footer-h2">Get in touch</h2>
           <a className="v4-link v4-footer-link" href="mailto:ramrith.rak@gmail.com">
-            ramrith.rak@gmail.com <span aria-hidden="true">↗</span>
+            ramrith.rak@gmail.com <ArrowUpRight className="v4-link-icon" aria-hidden="true" focusable="false" />
           </a>
         </div>
         <div className="v4-footer-socials" aria-label="Social links">
@@ -23,7 +24,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              {link.name} <span aria-hidden="true">↗</span>
+              {link.name} <ArrowUpRight className="v4-link-icon" aria-hidden="true" focusable="false" />
             </a>
           ))}
         </div>

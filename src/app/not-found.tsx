@@ -1,3 +1,4 @@
+import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import type { Metadata } from "next";
 
@@ -15,7 +16,7 @@ export default function NotFound() {
           The page you&apos;re looking for doesn&apos;t exist or has been moved.
         </p>
         <Link href="/" className="v4-link v4-primary">
-          Back to Home <span aria-hidden="true">→</span>
+          Back to Home <ArrowRight className="v4-link-icon" aria-hidden="true" focusable="false" />
         </Link>
       </div>
     </div>
