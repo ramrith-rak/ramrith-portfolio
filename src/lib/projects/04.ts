@@ -5,7 +5,7 @@ export const project04: CaseStudyProject = {
   tag: "UX/UI DESIGN",
   title: "NUAMO",
   description:
-    "A self-initiated macOS menu bar utility and 5-locale launch website designed to hide private apps, notifications, and Desktop icons during screen sharing while keeping them visible to the presenter. Built through agentic engineering and tested in live daily calls.",
+    "A self-initiated macOS menu bar utility and bilingual (TH/EN) launch storefront designed to hide private apps, notifications, and Desktop icons during screen sharing while keeping them visible to the presenter. Built through agentic engineering, shipped to production at v1.0.0, and available at nuamoapp.com.",
   type: "MACOS APP & WEB",
   featured: true,
   image: "/projects/04/hero.png",
@@ -13,7 +13,7 @@ export const project04: CaseStudyProject = {
   liveUrl: "https://nuamoapp.com",
   liveLabel: "Visit nuamoapp.com",
   role: "Sole UX/UI Designer & Product Builder",
-  timeline: "Dec 2026 (v1.0-rc)",
+  timeline: "Dec 2026 (v1.0.0 Launched)",
   tools: ["Agentic Engineering", "SwiftUI / AppKit", "Astro", "Cloudflare Workers", "Figma"],
   sections: [
     {
@@ -173,10 +173,10 @@ export const project04: CaseStudyProject = {
     },
     {
       type: "text-group",
-      heading: "Pre-Launch Web Strategy (nuamoapp.com)",
+      heading: "Launch Web Strategy (nuamoapp.com)",
       paragraphs: [
-        "While Apple Developer ID notarization was still pending, offering an unsigned .dmg download would trigger macOS Gatekeeper warnings ('Unidentified Developer') and hurt trust for a privacy utility.",
-        "Instead, I built a Waitlist-first landing page in 5 locales (EN, TH, ZH, JA, KO) centered on an interactive Split-Screen One-Way Mirror Demo so visitors can test the dual-view concept directly in the browser before joining the waitlist.",
+        "Before notarization was complete, I ran a waitlist-first landing page centered on an interactive Split-Screen One-Way Mirror Demo so visitors could test the dual-view concept in the browser instead of encountering Gatekeeper warnings from an unsigned build.",
+        "For the v1.0.0 public launch, I streamlined the storefront from 5 languages down to TH/EN to prevent stale-pricing drift and focus support on core users, added a dedicated support page, and integrated Stripe Hosted Checkout with PromptPay and cards (THB) for Thailand and cards (USD) internationally — keeping the 100% offline Ed25519 license key delivery intact.",
       ],
     },
     {
@@ -200,16 +200,16 @@ export const project04: CaseStudyProject = {
           src: "/projects/04/web-pricing.png",
           alt: "Nuamo Early Bird one-time pricing tiers on nuamoapp.com",
           caption:
-            "One-time pricing tiers (Personal, Pro / Lifetime, Team Pack) with 14-day full trial and offline activation.",
+            "One-time Early Bird pricing tiers (Personal, Pro / Lifetime for up to 3 Macs, Team Pack for up to 5 Macs) with Stripe checkout, PromptPay support in Thailand, and offline activation.",
         },
       ],
     },
     {
       type: "text-group",
-      heading: "Status, Limitations & Next Steps",
+      heading: "Launch Status & Next Steps",
       paragraphs: [
-        "Nuamo is currently at v1.0-rc: the macOS app, offline Ed25519 licensing flow, Polar webhook issuance worker, and 5-locale waitlist website are built and verified locally. Public .dmg distribution and live checkout are intentionally held until Apple Developer ID signing and notarization are complete.",
-        "Because the product has not launched publicly yet, this case study does not claim conversion or revenue numbers. Post-launch, the primary metrics I plan to track are onboarding permission completion rate, real-world screen-share detection accuracy across conferencing apps, and waitlist-to-trial conversion.",
+        "Nuamo v1.0.0 is now live at nuamoapp.com with signed, notarized macOS builds, R2-hosted .dmg downloads, Sparkle auto-updates, Stripe Hosted Checkout (THB PromptPay/cards and USD cards), offline Ed25519 license key issuance, and a dedicated support page.",
+        "Because the launch is recent, this case study does not yet claim conversion or revenue numbers. Moving forward, I am tracking onboarding permission completion, real-world screen-share detection accuracy across conferencing apps, and trial-to-paid conversion.",
       ],
     },
   ],
