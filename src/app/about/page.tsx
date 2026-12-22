@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowRight } from "lucide-react";
+import { ArrowRight, FileText } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ClickableImage } from "@/components/image-lightbox";
@@ -7,7 +7,7 @@ import { RESUME_PATH } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "UX/UI Designer based in Nonthaburi (Bangkok Metropolitan Area) — bridging business goals and development through clear design and AI-assisted engineering.",
+  description: "UX/UI Designer and Business Analyst in Nonthaburi, experienced in enterprise ERP delivery and AI-assisted development.",
 };
 
 export default function About() {
@@ -31,16 +31,17 @@ export default function About() {
               Hi, I&apos;m Ramrith.
             </h1>
             <p className="v4-copy v4-hero-copy mb-6">
-              UX/UI Designer with over 2 years of experience in enterprise ERP, financial software, and independent products. My foundation is design, and I work across the full product cycle — talking to clients, designing systems, building working features with agentic AI, testing with users, working through design handoff and on-site UAT — and shipping independent products like NUAMO end-to-end.
+              I am a UX/UI Designer and Business Analyst with over 2 years of experience in enterprise ERP. I started by understanding users, designing systems and working with developers. Today I also use AI coding agents to build and test software. I designed and launched Nuamo as an independent product.
             </p>
             <div className="v4-links">
               <a
                 href={asset(RESUME_PATH)}
+                aria-label="Open Resume PDF in a new tab"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="v4-link v4-primary"
               >
-                Download Resume <ArrowDown className="v4-link-icon" aria-hidden="true" focusable="false" />
+                View Resume <FileText className="v4-link-icon" aria-hidden="true" focusable="false" />
               </a>
               <Link
                 href="/contact"
@@ -64,8 +65,20 @@ export default function About() {
               Good software starts with understanding the problem before touching the interface. I begin every project by listening — to clients, to users, and to the constraints most people skip — then design with those constraints as the foundation.
             </p>
             <p className="v4-copy text-[16px] md:text-[18px] leading-[1.65] max-w-[65ch]">
-              I don&apos;t stop at static mockups. I think in systems and use agentic AI with engineering discipline — clear specs, automated checks, and hands-on UAT with real users — to turn designs into working software alongside developers.
+              My foundation is UX/UI and business analysis. I learned basic Python at university and am currently studying data science at DataRockie, where I am developing foundational R and SQL skills and a better understanding of databases. I use AI agents to implement software while remaining responsible for business rules, design decisions and the quality of the result.
             </p>
+          </div>
+        </section>
+
+        <section className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-14 mb-16 md:mb-24">
+          <div className="md:col-span-4">
+            <h2 className="v4-h2">Professional experience</h2>
+          </div>
+          <div className="md:col-span-8">
+            <p className="v4-copy text-[16px] md:text-[18px] leading-[1.65]">At Gen Soft, I work on enterprise financial software as a UX/UI Designer and Business Analyst, with growing responsibility for AI-assisted development and validation.</p>
+            <Link href="/experience" className="v4-link mt-3">
+              View ERP experience <ArrowRight className="v4-link-icon" aria-hidden="true" focusable="false" />
+            </Link>
           </div>
         </section>
 
@@ -98,11 +111,11 @@ export default function About() {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-14">
             <div className="md:col-span-4">
               <div className="v4-type text-sm mb-1 tabular-nums">03</div>
-              <h3 className="v4-h2 text-[22px] md:text-[26px] text-[#191919]">Agentic Engineering &amp; UAT</h3>
+              <h3 className="v4-h2 text-[22px] md:text-[26px] text-[#191919]">AI-Assisted Development &amp; Testing</h3>
             </div>
             <div className="md:col-span-8">
               <p className="v4-copy text-[16px] md:text-[18px] leading-[1.65] max-w-[65ch]">
-                I partner with agentic AI using structured specs, design guardrails, and automated tests to build UI prototypes and support implementation handoff (including .NET Blazor and modern web stacks), then validate flows through on-site UAT before release.
+                I work with Claude Code, Codex and Antigravity on .NET Blazor, database workflows and reporting. I define QA checks, use Playwright and regression tests, inspect database results and compare financial behavior during client UAT.
               </p>
             </div>
           </div>

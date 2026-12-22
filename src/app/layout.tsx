@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     default: "Ramrith Rakpoun | UX/UI Designer",
     template: "%s | Ramrith Rakpoun",
   },
-  description: "I design websites and apps that make complex tasks easier to follow.",
+  description: "UX/UI design, business analysis and AI-assisted ERP development and delivery.",
 };
 
 export default function RootLayout({

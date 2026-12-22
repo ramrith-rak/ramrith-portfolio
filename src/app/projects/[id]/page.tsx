@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { PROJECTS, CONTACT_LINKS } from "@/lib/data";
+import { PROJECTS } from "@/lib/data";
 import { PROJECT_CONTENT } from "@/lib/projects";
 import { SectionRenderer } from "@/components/projects/section-renderer";
 import { ClickableImage } from "@/components/image-lightbox";
@@ -49,7 +49,6 @@ export default async function ProjectPage({
   if (!project || !content) notFound();
 
   const nextProject = PROJECTS[(currentIndex + 1) % PROJECTS.length];
-  const emailLink = CONTACT_LINKS.find((l) => l.name === "Email")?.href ?? "mailto:ramrith.rak@gmail.com";
 
   return (
     <div className="v4-container py-10 md:py-16">
@@ -182,10 +181,10 @@ export default async function ProjectPage({
                 Let&apos;s discuss how a similar approach could help with your product.
               </p>
             </div>
-            <a href={emailLink} className="v4-link v4-primary shrink-0">
-              Start a conversation
-              <ArrowUpRight size={16} strokeWidth={2} aria-hidden="true" />
-            </a>
+            <Link href="/contact" className="v4-link v4-primary shrink-0">
+              Contact me
+              <ArrowRight size={16} strokeWidth={2} aria-hidden="true" />
+            </Link>
           </div>
         </div>
       </div>

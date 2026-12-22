@@ -4,7 +4,7 @@ export const project01: CaseStudyProject = {
   id: "01",
   tag: "LOGISTICS",
   title: "THAILAND POST",
-  description: "UX redesign of the official Track & Trace app focusing on transparency, estimated delivery accuracy, and user trust.",
+  description: "Independent Figma redesign of Thailand Post’s Track & Trace app, focusing on clear parcel status and delivery estimates. Not an official rollout.",
   type: "MOBILE APP",
   featured: false,
   image: "/projects/01/hero.png",
@@ -89,7 +89,7 @@ export const project01: CaseStudyProject = {
       type: "image",
       src: "/projects/01/image-2.png",
       alt: "Low fidelity wireframe prototypes",
-      caption: "Low-fidelity prototypes — testing structure and flow before visual design.",
+      caption: "Low-fidelity prototypes — exploring structure and flow before visual design.",
     },
     {
       type: "image",
@@ -116,8 +116,8 @@ export const project01: CaseStudyProject = {
       heading: "What I Learned",
       items: [
         "User research is core. The persona's anxiety wasn't just about an outdated UI — it stemmed from missing critical information like Estimated Delivery Time. Research revealed the root cause, not just the symptom.",
-        "Good UI is trustworthy UI. The ambiguity of the old design (unclear statuses, hidden help menus) directly eroded user confidence. Transparency through a visual Progress Tracker and clear status details rebuilds that trust.",
-        "A feature only exists if users can find it. The old design's barcode scanner was hidden inside a modal. Moving it to a prominent location next to the search bar solved a critical discoverability problem without building anything new.",
+        "Good UI is trustworthy UI. The ambiguity of the old design (unclear statuses, hidden help menus) directly eroded user confidence. A visual progress tracker and clearer status details aim to rebuild that trust; the redesign was not deployed.",
+        "A feature only exists if users can find it. The old design's barcode scanner was hidden inside a modal. Moving it to a prominent location next to the search bar was intended to improve discoverability without adding a new feature.",
       ],
     },
     {
@@ -127,7 +127,7 @@ export const project01: CaseStudyProject = {
         "User Research & Analysis — synthesized qualitative data from interviews, observation, personas, journey maps, and competitor analysis",
         "Problem Solving & Ideation — translated abstract pain points (anxiety, inability to plan) into tangible solutions (ETA display, Progress Tracker)",
         "Information Architecture — restructured the app's IA with clear bottom navigation and tabbed detail views",
-        "UI/UX Design & Prototyping — delivered a high-fidelity prototype focused on clarity, trust, and addressing every failure of the old design",
+        "UI/UX Design & Prototyping — delivered a high-fidelity prototype focused on clarity, trust, and addressing the prioritized usability issues",
       ],
     },
   ],

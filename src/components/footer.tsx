@@ -1,4 +1,7 @@
+"use client";
+
 import { ArrowUpRight } from "lucide-react";
+import { usePathname } from "next/navigation";
 const SOCIAL_LINKS = [
   { name: "LinkedIn", href: "https://linkedin.com/in/ramrith-rak" },
   { name: "GitHub", href: "https://github.com/ramrith-rak" },
@@ -6,6 +9,10 @@ const SOCIAL_LINKS = [
 ] as const;
 
 export function Footer() {
+  const pathname = usePathname();
+  if (pathname.replace(/\/$/, "") === "/contact") {
+    return <footer className="v4-footer"><div className="v4-container text-[15px] text-[#52524E]">Ramrith Rakpoun · UX/UI Designer</div></footer>;
+  }
   return (
     <footer id="contact" className="v4-footer">
       <div className="v4-container">
