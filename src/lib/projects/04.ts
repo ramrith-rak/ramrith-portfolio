@@ -5,7 +5,7 @@ export const project04: CaseStudyProject = {
   tag: "UX/UI DESIGN",
   title: "NUAMO",
   description:
-    "A self-initiated macOS menu bar utility and bilingual (TH/EN) launch storefront designed to hide private apps, notifications, and Desktop icons during screen sharing while keeping them visible to the presenter. Built through agentic engineering, shipped to production at v1.0.0, and available at nuamoapp.com.",
+    "A self-initiated macOS menu bar utility and bilingual (TH/EN) launch storefront designed to hide private apps, notifications, and Desktop icons during screen sharing while keeping them visible to the presenter. Designed and built with AI assistance, launched at v1.0.0, and available at nuamoapp.com.",
   type: "MACOS APP & WEB",
   featured: true,
   image: "/projects/04/hero.png",
@@ -14,14 +14,14 @@ export const project04: CaseStudyProject = {
   liveLabel: "Visit nuamoapp.com",
   role: "Sole UX/UI Designer & Product Builder",
   timeline: "Dec 2026 (v1.0.0 Launched)",
-  tools: ["Agentic Engineering", "SwiftUI / AppKit", "Astro", "Cloudflare Workers", "Figma"],
+  tools: ["AI-Assisted Development", "SwiftUI / AppKit", "Astro", "Cloudflare Workers", "Figma"],
   sections: [
     {
       type: "text-group",
       heading: "Overview & Context",
       paragraphs: [
         "When presenting on macOS over Zoom, Google Meet, or LINE, I frequently share my entire screen so I can move freely between Figma, slides, browsers, and code. Doing that safely meant closing messaging apps, turning on Do Not Disturb, and hiding Desktop files before every call.",
-        "I created Nuamo as a self-initiated macOS product to solve this workflow directly. As the sole UX/UI designer and product builder, I defined the interaction model, window states, bilingual Thai/English microcopy, and web conversion strategy, using agentic engineering to build and test working macOS and web builds.",
+        "I created Nuamo as a self-initiated macOS product to solve this workflow directly. As the sole UX/UI designer and product builder, I defined the interaction model, window states, bilingual Thai/English microcopy, and web conversion strategy, using AI coding agents to build and test the macOS app and website.",
       ],
     },
     {

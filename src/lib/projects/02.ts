@@ -5,13 +5,13 @@ export const project02: CaseStudyProject = {
   tag: "UX/UI DESIGN",
   title: "HRM — From Paper to Prototype",
   description:
-    "A self-initiated HRM concept and functional prototype inspired by paper-based workflows at my workplace. Built through agentic engineering and evaluated in a one-month shadow pilot with four coworkers.",
+    "A self-initiated HRM concept and functional prototype inspired by paper-based workflows at my workplace. Built with AI assistance and evaluated in a one-month shadow pilot with four coworkers.",
   type: "WEB APP",
   featured: true,
   image: "/projects/02/hero.png",
   role: "Sole UX/UI Designer & Product Builder",
   timeline: "1 Month (Feb 2026 – Mar 2026)",
-  tools: ["Agentic Engineering", "Next.js 16", "React 19", "MUI v7", "TypeScript", "PostgreSQL", "Prisma"],
+  tools: ["AI-Assisted Development", "Next.js 16", "React 19", "MUI v7", "TypeScript", "PostgreSQL", "Prisma"],
   sections: [
     {
       type: "text-group",
@@ -50,9 +50,9 @@ export const project02: CaseStudyProject = {
     },
     {
       type: "text-group",
-      heading: "Agentic Engineering Process",
+      heading: "AI-Assisted Development",
       paragraphs: [
-        "Rather than stopping at static mockups, I used agentic engineering to turn the defined flows into a functional prototype. I specified the user journeys, data relationships, interface states, permissions, and edge cases; the agent generated implementation changes that I reviewed and tested.",
+        "Rather than stopping at static mockups, I used AI coding agents to turn the defined flows into a functional prototype. I specified the user journeys, data relationships, interface states, permissions, and edge cases; the agent generated implementation changes that I reviewed and tested.",
         "This direct loop let me test interaction decisions against working records while the structure was still easy to change. The focus stayed on whether the workflow behaved correctly, not on how much code was generated.",
       ],
     },
