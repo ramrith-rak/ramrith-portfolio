@@ -14,19 +14,34 @@ const responsibilities = [
 
 export default function Experience() {
   return (
-    <div className="v4-container py-10 md:py-16">
+    <div className="v4-container py-8 md:py-12">
       <div className="max-w-5xl mx-auto">
-        <Link href="/#work" className="v4-link mb-8">
+        <Link href="/#work" className="v4-link mb-6">
           <ArrowLeft className="v4-link-icon" aria-hidden="true" focusable="false" /> Back to work
         </Link>
         <header className="mb-10 md:mb-14">
           <div className="v4-type mb-2">Professional experience · Gen Soft Co., Ltd.</div>
-          <h1 className="v4-h1 mb-4">Enterprise ERP delivery</h1>
-          <p className="v4-copy v4-hero-copy max-w-[65ch]">I turn complex financial requirements into usable, tested software for three savings cooperatives in Thailand.</p>
+          <h1 className="v4-h1 mb-4">Designing and building enterprise ERP</h1>
+          <p className="v4-copy v4-hero-copy max-w-[65ch]">I combine UX/UI design, business analysis and AI-assisted development to deliver tested ERP software for savings cooperatives in Thailand.</p>
           <div className="mt-6 pt-5 border-t border-[#CFCDC6] grid gap-5 sm:grid-cols-2">
             <div><div className="v4-type mb-1">Role</div><p className="font-semibold text-[#191919]">UX/UI Designer &amp; Business Analyst</p></div>
             <div><div className="v4-type mb-1">Employment</div><p className="font-semibold text-[#191919]">Oct 2024 – Present · Bangkok</p></div>
           </div>
+          <dl className="mt-5 pt-5 border-t border-[#CFCDC6] grid grid-cols-3 gap-3 sm:gap-6">
+            <div className="flex flex-col-reverse justify-end">
+              <dt className="mt-1 text-sm sm:text-[16px] font-medium text-[#52524E] break-words">ERP clients</dt>
+              <dd className="text-[clamp(1.5rem,3.5vw,2.5rem)] leading-tight font-bold text-[#191919]">3</dd>
+            </div>
+            <div className="flex flex-col-reverse justify-end">
+              <dt className="mt-1 text-sm sm:text-[16px] font-medium text-[#52524E] break-words">Full ERP migration pilot</dt>
+              <dd className="text-[clamp(1.5rem,3.5vw,2.5rem)] leading-tight font-bold text-[#191919]">1</dd>
+            </div>
+            <div className="flex flex-col-reverse justify-end">
+              <dt className="mt-1 text-sm sm:text-[16px] font-medium text-[#52524E] break-words">Migration test day</dt>
+              <dd className="text-[clamp(1.5rem,3.5vw,2.5rem)] leading-tight font-bold text-[#191919]">27/30</dd>
+            </div>
+          </dl>
+          <p className="text-sm text-[#52524E] mt-3">Migration validation in progress as of 22 Dec 2026.</p>
         </header>
 
         <section aria-labelledby="scope-title" className="mb-12 md:mb-16">
@@ -44,24 +59,19 @@ export default function Experience() {
 
         <section aria-labelledby="progress-title" className="mb-12 md:mb-16 border-l-2 border-[#191919] pl-4 md:pl-6">
           <div className="v4-type mb-2">Migration testing · 22 Dec 2026</div>
-          <h2 id="progress-title" className="v4-h2 mb-3">27 of 30 days reached in validation</h2>
-          <p className="v4-copy max-w-[65ch]">Historical transaction testing has reached day 27 of the planned 30-day cycle. I compare the migrated system’s transactions and reports against the legacy ERP. Validation is still in progress; the migrated system is not in production.</p>
+          <h2 id="progress-title" className="v4-h2 mb-3">How I validate the migration</h2>
+          <p className="v4-copy max-w-[65ch]">I test the migrated system using historical transactions and compare its reports and balances against the legacy ERP. Validation is still in progress; the migrated system is not in production.</p>
           <p className="text-[14px] mt-4 text-[#52524E]">Client identities, records and screenshots are confidential.</p>
         </section>
 
         <section aria-labelledby="design-title" className="mb-12 md:mb-16">
           <h2 id="design-title" className="v4-h2 mb-3">Designing for complex financial workflows</h2>
-          <p className="v4-copy max-w-[65ch]">I meet users to understand their tasks and financial rules, map business processes and user flows, and design the interface in Figma. I replace internal codes with understandable Thai guidance and clearer warnings, and refine reusable light and dark design tokens with accessibility in mind.</p>
-          <aside className="mt-5 bg-[#EFEDE7] rounded-[12px] p-5 md:p-6" aria-labelledby="design-example">
-            <div className="v4-type mb-2">Example from real work · Dec 2026</div>
-            <h3 id="design-example" className="text-[19px] font-bold mb-2">Making a complex financial form easier to understand</h3>
-            <p className="v4-copy max-w-[65ch] text-[16px] leading-[1.65]">A financial settings form exposed internal codes without explaining their consequences. I replaced them with plain Thai summaries, guidance and warnings for missing required settings. I use desktop and mobile checks, keyboard verification and automated tests to validate this kind of change.</p>
-          </aside>
+          <p className="v4-copy max-w-[65ch]">I work directly with users to understand requirements and business rules, map system workflows, and design interfaces in Figma. I improve the design system and test the modules I am responsible for before presenting them to clients.</p>
           <div className="mt-5 grid gap-4 md:grid-cols-3">
             {[
-              ["Understand", "User requirements, activity and use case diagrams, business process flows."],
-              ["Design", "User flows, Figma prototypes, clear labels, form states and accessible components."],
-              ["Validate", "Test features, present in user acceptance testing (UAT), collect feedback and retest. Present assigned modules to the acceptance committee."],
+              ["Understand", "Gather user requirements and map business processes with activity diagrams, use case diagrams and user flows."],
+              ["Design", "Create Figma designs and improve the design system for consistent interfaces."],
+              ["Validate", "Test features, conduct user acceptance testing (UAT), refine based on feedback and retest. Present assigned modules to the acceptance committee."],
             ].map(([title, detail]) => (
               <div key={title} className="border-t border-[#CFCDC6] pt-4">
                 <h3 className="text-[18px] font-bold mb-2">{title}</h3>
@@ -78,7 +88,7 @@ export default function Experience() {
             {[
               ["Build and adapt", "Use AI agents to adapt .NET Blazor interfaces, backend logic and database workflows, and create reports in iReport."],
               ["Review and test", "Define specifications, assign separate AI development and QA roles, review changes and run Playwright and regression tests."],
-              ["Protect quality", "Improve application security and design-system consistency; use rollback safeguards before UAT releases."],
+              ["Protect quality", "Improve application security and design-system consistency."],
               ["Compare financial results", "Replay historical transactions, compare reports and balances with legacy records, diagnose discrepancies and retest."],
             ].map(([title, detail]) => (
               <div key={title} className="border-t border-[#CFCDC6] pt-4">
